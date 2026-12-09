@@ -1,0 +1,239 @@
+offset_call	rt	text
+0x02b3e	-3542	**************************  TRUCKING - the Game  *******************************
+0x02ba0	-3528	Anzahl der Unternehmer (max.5) : 
+0x02c54	-3554	ATARI
+0x02c74	-3542	Eingabe Spielername (max.15 Zeichen) & Firmenname (max.15 Zeichen)
+0x02d06	-3542	Spieler # 
+0x02d1e	-3542	  
+0x02d64	-3542	Firma : 
+0x03054	-3554	Unternehmer  : 
+0x0308e	-3554	Firma        : 
+0x030c8	-3554	Abgaben pro Runde :
+0x03112	-3554	Dispokredit bis   :
+0x0315c	-3554	Kreditzinsen (2%) :
+0x031c2	-3554	RUNDE   #
+0x031fe	-3554	SPIELER #
+0x0323a	-3554	AUFTRAG #
+0x03276	-3554	LKWs    :
+0x032ba	-3554	FAHRT   :
+0x0364a	-3554	Bisher erreichte Punkte :
+0x036a6	-3554	Titel :
+0x0375e	-3566	* 
+0x03780	-3566	 *
+0x037a2	-3554	JACKPOT :
+0x037e6	-3566	DM
+0x03802	-3554	LKW-Rennen ab
+0x0384a	-3566	DM
+0x038fa	-3554	Fracht : 
+0x0394e	-3554	LKW    : 
+0x039a2	-3554	von  
+0x039f2	-3554	nach 
+0x03a42	-3554	ca.
+0x03ab8	-3566	Km
+0x03aec	-3554	Wert:
+0x03b64	-3554	Angeb.:
+0x03bde	-3566	----------------------------
+0x040ee	-3566	------------------
+0x04116	-3566	- Keine weiteren -
+0x0413e	-3566	-    Aufträge    -
+0x04166	-3566	-  Wähle WEITER  -
+0x0418e	-3566	------------------
+0x042c4	-3566	***   TRUCKING   ***|      S P I E L
+0x042f0	-3554	END|NEU|NIX
+0x04678	-3554	Wenn Sie mehr Diesel|benötigen,sollten Sie|eine Ölfirma kaufen.
+0x046c0	-3566	No Ewing
+0x04848	-3554	Info LKW : 
+0x04886	-3566	Tankinhalt :
+0x048ac	-3566	Verbrauch  :
+0x048d2	-3566	Abgaben DM :
+0x048f8	-3566	KM/h       :
+0x0491e	-3566	Radius  KM :
+0x04944	-3566	Diesel  l  :
+0x0496a	-3566	    für KM :
+0x04990	-3566	--------------------
+0x049be	-3566	Beurteilung T Ü V:
+0x04a0e	-3566	--------------------
+0x04a3c	-3554	Beurteilung Reifen:
+0x04a8e	-3566	--------------------
+0x04c86	-3566	REIFEN
+0x04ca6	-3566	CHECK-UP
+0x04db4	-3566	DM
+0x04dd0	-3566	DM
+0x04e0e	-3554	LKW wird bald Stillgelegt !
+0x04e44	-3554	Sehr hohe Kilometerleistung !
+0x04e9e	-3554	LKW wird mit sofortiger
+0x04ed0	-3554	Wirkung Stillgelegt !
+0x05058	-3566	Klick Maus
+0x057c4	-3528	Name : 
+0x057fc	-3528	Firma :
+0x0584a	-3542	Kapital : 
+0x0589a	-3528	Kredit bis : 
+0x058f2	-3528	LKWs : 
+0x05914	-3542	  *   Standorte : 
+0x05940	-3528	  *   Punkte : 
+0x05972	-3528	-------------------------------------------------------------------------------
+0x059fc	-3542	KLICK MAUS
+0x05a38	-3554	Eine Festlegung der Route|ohne Auftrag ist nicht|möglich !!
+0x05a7c	-3566	Na gut
+0x05be4	-3566	                
+0x05ea0	-3554	Weiter geht's nicht.|Eine Weltreise ist bei|Neckermann billiger !
+0x05eea	-3566	Jajaja
+0x060fe	-3566	Die Höflichkeit gebietet es,|durch mind. 1 Stadt dieses|schönen Landes zu fahren .
+0x06158	-3566	Schaumal
+0x06282	-3566	      
+0x065a8	-3566	      
+0x0663a	-3566	                
+0x06730	-3566	Veranstalten Sie ein|internationales Länderhüpfen ?|Sie haben den Zoll vergessen !
+0x0678a	-3566	ZOLL
+0x06814	-3566	Ihr Ziel: 
+0x0684a	-3554	|Sie haben den Zoll vergessen !
+0x06878	-3566	ZOLL
+0x06980	-3554	Ich sehe keinen Standort !|Soll ich von Hawaii|aus starten ??
+0x069c6	-3554	Oha
+0x06a26	-3554	Möchten Sie den Transport|mit einer Schubkarre|erledigen ??
+0x06a6a	-3566	No LKW
+0x06ad8	-3554	Dieser LKW wurde|in dieser Runde|bereits gefahren !
+0x06b14	-3566	Soso
+0x06b76	-3566	Wünschen Sie eine|Frachtversicherung ?|Preis: 5% des Transportwertes
+0x06bc2	-3554	Herdamit|Abernein
+0x06cc4	-3554	Möchte einer der werten|Mitspieler diese Fahrt|SABOTIEREN ?
+0x06d08	-3566	Nixda|Jawohlja
+0x06d8e	-3566	*** SABOTAGE ***
+0x06db4	-3542	Wer will Sabotieren (bitte Spielernummer) : 
+0x06e46	-3554	Hey, 
+0x06e6c	-3566	 |Machst du Witze ?|Ohne Geld keine Sabotage !
+0x06ea8	-3566	Na gut
+0x06ed8	-3566	OK, 
+0x06efc	-3554	 |Dieser Spaß kostet 10.000 DM.|KLICK....
+0x06f34	-3566	HIER|Ach nee
+0x071d4	-3566	FAHRTBERICHT
+0x0723e	-3566	LKW         : 
+0x07276	-3566	Standort    : 
+0x072ca	-3566	Fracht      : 
+0x07306	-3566	von         : 
+0x07342	-3566	nach        : 
+0x0737e	-3554	Wert        :
+0x073ce	-3566	DM
+0x073e6	-3554	Angeb.      :
+0x07436	-3566	DM
+0x076ea	-3566	Dieser LKW wird mit sofortiger
+0x0771e	-3554	Wirkung Stillgelegt, weil
+0x0774e	-3554	er eine erhebliche Gefahr für
+0x07782	-3554	den Straßenverkehr darstellt.
+0x0792c	-3554	# REIFENPANNE #
+0x07a0a	-3566	DM
+0x07b34	-3554	* DIESELVERBRAUCH *
+0x07cd2	-3554	* Es ist nicht genug Diesel vorrätig,
+0x07d44	-3554	* um den nächsten Ort zu erreichen.
+0x07db4	-3554	* Abschleppkosten : 1000 DM
+0x07f0e	-3554	~ Miese REIFEN - Strafe :
+0x07fda	-3566	DM
+0x080ca	-3554	> LKW - Ordnungsstrafe  :
+0x08196	-3566	DM
+0x08274	-3554	^ Motorschaden      :
+0x08384	-3566	DM
+0x0847e	-3554	. Ziel : ZOLL DM:
+0x085bc	-3554	. Ziel : 
+0x08734	-3566	Km
+0x08d4a	-3566	Kosten :
+0x08db4	-3566	DM
+0x08e26	-3566	Strafe :
+0x08e90	-3566	DM
+0x08f40	-3554	-------------------------------------
+0x08fd6	-3554	* Sie erhalten keine Frachtgebühr !
+0x0922e	-3554	* Sie erhalten keine Frachtgebühr !
+0x093e2	-3554	* Sie erhalten keine Frachtgebühr !
+0x09470	-3554	* Sie erhalten keine Frachtgebühr !
+0x09528	-3554	* Sie sind ohne Fracht gefahren !
+0x0958e	-3554	* Strafe : 10 % des Warenwertes !
+0x0965c	-3566	DM
+0x09788	-3566	* Sie haben an die falsche Adresse
+0x097ee	-3554	* geliefert. Sie haften in Höhe des
+0x09856	-3554	* Warenwertes !
+0x09938	-3566	* Hoffentlich hatten Sie Spaß an der
+0x099a0	-3566	* Rundreise - so ganz ohne Ladung.
+0x09a06	-3554	* Strafe : 15 % des Warenwertes !
+0x09b7e	-3566	DM
+0x09bec	-3566	RÜCKFAHRT-KOSTEN :
+0x09c8c	-3566	DM
+0x09cd2	-3554	Für
+0x09d64	-3566	Km
+0x0a1ca	-3554	Steuerabzug :
+0x0a266	-3566	% der Frachtrate
+0x0a33e	-3566	DM
+0x0a590	-3566	KLICK MAUS
+0x0a778	-3554	Die Ladung ist versichert
+0x0ab86	-3542	 LKW-KAUF - Wähle LKW oder ZURÜCK 
+0x0acec	-3528	 Kauf ohne Standort nicht möglich - Wähle ZURÜCK 
+0x0b03c	-3566	NO MONEY
+0x0b04c	-3566	Jammer
+0x0b0ae	-3566	Ein LKW dieser Marke|reicht aus. Dieser Spaß|kostet Sie 5.000 DM
+0x0b0f6	-3554	Schreck
+0x0b15e	-3566	Sie haben die Absicht,den LKW|
+0x0b19c	-3566	|zu kaufen .
+0x0b1b6	-3566	Richtig|Falsch
+0x0b392	-3528	 LKW-VERKAUF - Wähle LKW oder ZURÜCK 
+0x0b4fc	-3542	 Verkauf ohne Standort nicht möglich - Wähle ZURÜCK 
+0x0b832	-3554	Verkauf ohne LKW|Dieser Spaß kostet|10.000 DM
+0x0b868	-3554	Schreck
+0x0ba32	-3528	 Angebot für 
+0x0ba5a	-3542	 :  
+0x0ba6c	-3542	 DM 
+0x0ba78	-3554	Nehmen Sie das Angebot an ?
+0x0ba9c	-3566	 Ja | Nixda 
+0x0c396	-3566	Keine Doppeltbelegung!
+0x0c3b4	-3554	Gut Gut
+0x0c426	-3566	NO MONEY
+0x0c436	-3566	Jammer
+0x0c458	-3554	Es wird eine Standort-|pauschale von 10.000 DM|erhoben.
+0x0c498	-3566	Jawoll
+0x0c628	-3566	Möchten Sie wirklich Ihren|Standort aufgeben ?
+0x0c65e	-3566	Nix da|Ja doch
+0x0c6e8	-3554	***   Verkauf unmöglich   ***|      LKW im Standort
+0x0c724	-3566	Herrje
+0x0c7b0	-3554	Ein Interessent zahlt|7.000 DM für Ihr|Standortgebäude.
+0x0c7f0	-3554	Na denn
+0x0c83a	-3566	Ihr Makler hat keinen|Interessenten für Ihr|Standortgebäude gefunden
+0x0c886	-3566	Schade
+0x0d260	-3566	ATARI 520 ST
+0x0d378	-3554	---------
+0x0d444	-3554	*** The Trucking Game ***|          Spiel
+0x0d476	-3566	Load|Save|Weiter
+0x0d4f6	-3554	\TRUCKING.SET\*.tru
+0x0d54e	-3566	.tru
+0x0d954	-3554	ATARI
+0x0d9da	-3554	\TRUCKING.SET\*.tru
+0x0da28	-3566	.tru
+0x0de48	-3566	\trucking.set\
+0x0de7c	-3566	\trucking.set\
+0x0ded0	-3566	Zum Spiel benötige ich|meine Bilder !|*** Game Out ***
+0x0df0e	-3554	END
+0x0df92	-3554	\trucking.set\pfeil.spr
+0x0dfb8	-3554	\trucking.set\pfeil.spr
+0x0dffe	-3554	Zum Spiel benötige ich|meinen Sprite !|*** Game Out ***
+0x0e03e	-3554	END
+0x0e25e	-3554	\trucking.set\lkw.spr
+0x0e282	-3554	\trucking.set\lkw.spr
+0x0e2c6	-3554	Zum Spiel benötige ich|meinen Sprite !|*** Game Out ***
+0x0e306	-3554	END
+0x0f370	-3566	\TRUCKING.SET\TRUCKER.HC
+0x0f396	-3566	\TRUCKING.SET\TRUCKER.HC
+0x0f3dc	-3554	Wo ist die Highscore-|datei geblieben ?
+0x0f40c	-3554	WEG
+0x0f4e8	-3566	\TRUCKING.SET\TRUCKER.HC
+0x0f50e	-3566	\TRUCKING.SET\TRUCKER.HC
+0x0f554	-3554	Wo ist die Highscore-|datei geblieben ?
+0x0f584	-3554	WEG
+0x0f66a	-3528	*************   T R U C K I N G   Y U P P I - G A R A G E  ******************
+0x0f87c	-3542	KLICK MAUS
+0x0fbfe	-3566	*** DAS LKW-RENNEN ***
+0x0fc2a	-3566	Der Jackpot ist voll !
+0x0fc56	-3566	Es geht um :
+0x0fc9c	-3566	DM
+0x0fcb4	-3542	KLICK MAUS
+0x0ff2c	-3542	Jackpot : 
+0x0ff44	-3528	 DM - DAS LKW-RENNEN 
+0x1005a	-3554	*  START  *
+0x1006e	-3566	PENG
+0x102b4	-3566	Sieger des Rennens|und des JACKPOTS|ist : 
+0x10314	-3554	HURRA

@@ -1,0 +1,192 @@
+{
+ "quelle": "TRUCKING.PRG, Datensegment (DATA-Zeilen), Index = Zeile in docs/original/extracted/trucking_data.tsv",
+ "daten": {
+  "tuev": [
+   "sehr gut",
+   "gut",
+   "befriedigend",
+   "ausreichend",
+   "mangelhaft",
+   "riskant",
+   "baldige Stillegung erforderlich",
+   "TÜV - Schock"
+  ],
+  "reifen": [
+   "sehr gut",
+   "gut",
+   "befriedigend",
+   "ausreichend",
+   "angenagtes Profil",
+   "kaum Profil",
+   "glatt wie ein Aal",
+   "schrecklich"
+  ],
+  "titel": [
+   "Fußgänger",
+   "Driver",
+   "Big Trucker",
+   "Street Champ",
+   "Highway Master",
+   "Super Trucker"
+  ],
+  "bilder": [
+   "titel.pic",
+   "karte_zl.pic",
+   "standort.pic",
+   "lkw_kauf.pic",
+   "desk.pic"
+  ],
+  "ereignisse": [
+   {
+    "id": 20,
+    "zeilen": [
+     "Ihr Fahrer fuhr volltrunken gegen",
+     "einen Baum. Dabei ging die Ladung",
+     "über Bord. Der LKW mußte",
+     "repariert werden. Sie haften für",
+     "die Ladung."
+    ]
+   },
+   {
+    "id": 21,
+    "zeilen": [
+     "Ihr Fahrer verliebte sich in eine",
+     "hübsche Anhalterin und fuhr mit",
+     "ihr in sein Glück.",
+     "IHR Pech : der LKW ist futsch und",
+     "Sie haften für die Ladung"
+    ]
+   },
+   {
+    "id": 22,
+    "zeilen": [
+     "Ihr Fahrer hat 100.000 DM auf der",
+     "Straße gefunden.",
+     "Daraufhin verschwand er und ließ",
+     "den LKW samt Ladung stehen.",
+     "Kosten für Ersatzfahrer:1000 DM"
+    ]
+   },
+   {
+    "id": 23,
+    "zeilen": [
+     "Unverschuldet wurde Ihr LKW in",
+     "einen Unfall verwickelt. Der",
+     "Schaden war beträchtlich. Die",
+     "Versicherung zahlt Ihnen einen",
+     "neuen LKW und die Frachtrate."
+    ]
+   },
+   {
+    "id": 24,
+    "zeilen": [
+     "An einem TRUCK STOP wurde Ihr",
+     "Fahrer in ein längeres Gespräch",
+     "über die Schweinezucht verwickelt.",
+     "Die Ladung wurde gestohlen, für",
+     "die SIE jetzt haften müssen."
+    ]
+   },
+   {
+    "id": 25,
+    "zeilen": [
+     "In einem Akt übergroßer Nächsten-",
+     "liebe verkaufte Ihr Fahrer die",
+     "LKW-Ladung für den halben Preis.",
+     "Sie haften aber für den ganzen",
+     "Wert der Ladung. GLÜCKWUNSCH !"
+    ]
+   },
+   {
+    "id": 26,
+    "zeilen": [
+     "Ihr Fahrer spielte Monopoli mit",
+     "gefälschtem Spielgeld. Dafür",
+     "geht er 14 Tage ins Gefängnis.",
+     "Ihr LKW altert derweil auf dem",
+     "Gefängnishof vor sich hin."
+    ]
+   },
+   {
+    "id": 27,
+    "zeilen": [
+     "Sehr holprige Strecke. Nicht nur,",
+     "daß Ihrem Fahrer immer schlecht",
+     "wird, nein auch den Reifen",
+     "Ihres LKWs bekommt dieser Weg",
+     "überhaupt nicht."
+    ]
+   },
+   {
+    "id": 28,
+    "zeilen": [
+     "Irgent ein Schmierfink malte ein",
+     "übergroßes PIN-UP-GIRL auf Ihren",
+     "LKW. Dieser muß nun neu Lackiert",
+     "werden und drei lange Tage vor",
+     "sich hin trocknen."
+    ]
+   },
+   {
+    "id": 29,
+    "zeilen": [
+     "GRATULATION !",
+     "Ihr Fahrer war der schnellste auf",
+     "der Autobahn. Die Radaranlage wurde",
+     "durch den Fahrtsog völlig zerstört.",
+     "SIE überweisen die Strafe !"
+    ]
+   },
+   {
+    "id": "sabotage_erfolg",
+    "zeilen": [
+     "      ****  SABOTAGE ****",
+     "Ein wirklich fürchterlicher Mensch",
+     "manipulierte die EDV-Anlage Ihrer",
+     "Bank, sodaß die 1/2 Frachtrate das",
+     "Konto des Saboteurs erreicht. SORRY"
+    ]
+   },
+   {
+    "id": "sabotage_fehlschlag",
+    "zeilen": [
+     "+++++++++++++++++++++++++++++++++++",
+     "+ An den Saboteur +STOP+          +",
+     "+ SABOTAGE nicht geglückt +STOP+  +",
+     "+ ZAHLEN MÜSSEN SIE TROTZDEM +STOP+",
+     "+++++++++++++++++++++++++++++++++++"
+    ]
+   },
+   {
+    "id": "sabotage_abgebrochen",
+    "zeilen": [
+     "+++++++++++++++++++++++++++++++++++",
+     "+ Sabotage wurde nicht durchge-   +",
+     "+ führt +STOP+ Geld wird nicht    +",
+     "+ erstattet +STOP+ Danke schön !  +",
+     "+++++++++++++++++++++++++++++++++++"
+    ]
+   },
+   {
+    "id": 30,
+    "zeilen": [
+     "Ihr Fahrer fand in einem Abfallkorb",
+     "Bargeld in Höhe von 50.000 DM.",
+     "Dieses Geld teilt er mit Ihnen,",
+     "weil Sie ihm schon seit Jahren eine",
+     "Gehaltserhöhung versprochen haben."
+    ]
+   },
+   {
+    "id": 31,
+    "zeilen": [
+     "An den Spediteur +STOP+ sagen Sie",
+     "Ihrem Fahrer +STOP+ daß er auf der",
+     "Autobahn +STOP+ nicht im Walzertakt",
+     "LKW fahren darf +STOP+ ...........",
+     "Ordnungsstrafe : 436 DM +STOP+"
+    ]
+   }
+  ]
+ }
+}

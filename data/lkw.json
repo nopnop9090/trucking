@@ -1,0 +1,45 @@
+{
+ "quelle": "TRUCKING.PRG, Datensegment (DATA-Zeilen), Index = Zeile in docs/original/extracted/trucking_data.tsv",
+ "daten": [
+  {
+   "nr": 1,
+   "name": "Midi-Truck",
+   "preis": 36500,
+   "tank_l": 65,
+   "verbrauch_l_100km": 12,
+   "abgabe_pro_runde": 230,
+   "kmh": 120,
+   "radius_km": 541
+  },
+  {
+   "nr": 2,
+   "name": "Street-Master",
+   "preis": 85000,
+   "tank_l": 150,
+   "verbrauch_l_100km": 22,
+   "abgabe_pro_runde": 810,
+   "kmh": 120,
+   "radius_km": 681
+  },
+  {
+   "nr": 3,
+   "name": "Big Mac",
+   "preis": 196734,
+   "tank_l": 250,
+   "verbrauch_l_100km": 65,
+   "abgabe_pro_runde": 3850,
+   "kmh": 130,
+   "radius_km": 384
+  },
+  {
+   "nr": 4,
+   "name": "Uni-Trans",
+   "preis": 235500,
+   "tank_l": 250,
+   "verbrauch_l_100km": 78,
+   "abgabe_pro_runde": 4400,
+   "kmh": 110,
+   "radius_km": 320
+  }
+ ]
+}

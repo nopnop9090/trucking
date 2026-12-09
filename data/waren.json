@@ -1,0 +1,257 @@
+{
+ "quelle": "TRUCKING.PRG, Datensegment (DATA-Zeilen), Index = Zeile in docs/original/extracted/trucking_data.tsv",
+ "daten": [
+  {
+   "nr": 1,
+   "name": "Schweinefleisch",
+   "typ": 3,
+   "wert": 15000
+  },
+  {
+   "nr": 2,
+   "name": "Rindfleisch",
+   "typ": 3,
+   "wert": 20000
+  },
+  {
+   "nr": 3,
+   "name": "Geflügelfleisch",
+   "typ": 3,
+   "wert": 10000
+  },
+  {
+   "nr": 4,
+   "name": "Kohl",
+   "typ": 5,
+   "wert": 1000
+  },
+  {
+   "nr": 5,
+   "name": "Erbsen",
+   "typ": 5,
+   "wert": 1000
+  },
+  {
+   "nr": 6,
+   "name": "Tomaten",
+   "typ": 5,
+   "wert": 3000
+  },
+  {
+   "nr": 7,
+   "name": "Gurken",
+   "typ": 5,
+   "wert": 3000
+  },
+  {
+   "nr": 8,
+   "name": "Kartoffeln",
+   "typ": 5,
+   "wert": 1400
+  },
+  {
+   "nr": 9,
+   "name": "Äpfel",
+   "typ": 5,
+   "wert": 900
+  },
+  {
+   "nr": 10,
+   "name": "Bananen",
+   "typ": 5,
+   "wert": 1400
+  },
+  {
+   "nr": 11,
+   "name": "Zitronen",
+   "typ": 5,
+   "wert": 1000
+  },
+  {
+   "nr": 12,
+   "name": "Apfelsinen",
+   "typ": 5,
+   "wert": 1500
+  },
+  {
+   "nr": 13,
+   "name": "Möbel",
+   "typ": 8,
+   "wert": 1000
+  },
+  {
+   "nr": 14,
+   "name": "Autos",
+   "typ": 4,
+   "wert": 150000
+  },
+  {
+   "nr": 15,
+   "name": "Computer",
+   "typ": 5,
+   "wert": 8000
+  },
+  {
+   "nr": 16,
+   "name": "Pakete",
+   "typ": 1,
+   "wert": 5000
+  },
+  {
+   "nr": 17,
+   "name": "Zeitungen",
+   "typ": 1,
+   "wert": 3000
+  },
+  {
+   "nr": 18,
+   "name": "Teppichböden",
+   "typ": 2,
+   "wert": 15000
+  },
+  {
+   "nr": 19,
+   "name": "Tiefkühlkost",
+   "typ": 3,
+   "wert": 15000
+  },
+  {
+   "nr": 20,
+   "name": "Kaffee",
+   "typ": 2,
+   "wert": 12000
+  },
+  {
+   "nr": 21,
+   "name": "Uhren",
+   "typ": 1,
+   "wert": 18000
+  },
+  {
+   "nr": 22,
+   "name": "Waschmaschinen",
+   "typ": 7,
+   "wert": 1000
+  },
+  {
+   "nr": 23,
+   "name": "Fernseher",
+   "typ": 8,
+   "wert": 1500
+  },
+  {
+   "nr": 24,
+   "name": "Holz",
+   "typ": 4,
+   "wert": 45000
+  },
+  {
+   "nr": 25,
+   "name": "Kohle",
+   "typ": 4,
+   "wert": 30000
+  },
+  {
+   "nr": 26,
+   "name": "Zucker",
+   "typ": 4,
+   "wert": 33000
+  },
+  {
+   "nr": 27,
+   "name": "Oel",
+   "typ": 4,
+   "wert": 55000
+  },
+  {
+   "nr": 28,
+   "name": "Benzin",
+   "typ": 4,
+   "wert": 65000
+  },
+  {
+   "nr": 29,
+   "name": "Rohre",
+   "typ": 4,
+   "wert": 18000
+  },
+  {
+   "nr": 30,
+   "name": "Kies",
+   "typ": 4,
+   "wert": 16000
+  },
+  {
+   "nr": 31,
+   "name": "Steine",
+   "typ": 4,
+   "wert": 15000
+  },
+  {
+   "nr": 32,
+   "name": "Zementsäcke",
+   "typ": 4,
+   "wert": 50000
+  },
+  {
+   "nr": 33,
+   "name": "Farben",
+   "typ": 5,
+   "wert": 3500
+  },
+  {
+   "nr": 34,
+   "name": "Autoreifen",
+   "typ": 6,
+   "wert": 1500
+  },
+  {
+   "nr": 35,
+   "name": "Torf",
+   "typ": 2,
+   "wert": 5000
+  },
+  {
+   "nr": 36,
+   "name": "Blumenerde",
+   "typ": 5,
+   "wert": 2000
+  },
+  {
+   "nr": 37,
+   "name": "Spielzeug",
+   "typ": 8,
+   "wert": 1000
+  },
+  {
+   "nr": 38,
+   "name": "Gemälde",
+   "typ": 3,
+   "wert": 250000
+  },
+  {
+   "nr": 39,
+   "name": "Werkzeug",
+   "typ": 8,
+   "wert": 1300
+  },
+  {
+   "nr": 40,
+   "name": "Videorecorder",
+   "typ": 5,
+   "wert": 5000
+  },
+  {
+   "nr": 41,
+   "name": "Geschirrspüler",
+   "typ": 7,
+   "wert": 2400
+  },
+  {
+   "nr": 42,
+   "name": "HIFI-Anlagen",
+   "typ": 5,
+   "wert": 5000
+  }
+ ]
+}
