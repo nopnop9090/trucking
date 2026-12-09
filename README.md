@@ -79,6 +79,6 @@ npm run typecheck  # TypeScript
 `npm run build` erzeugt in `dist/` eine statische Seite mit relativen Pfaden; sie läuft in jedem Unterordner eines
 Webservers. Für die PWA (Offline-Modus, Installation) ist HTTPS nötig.
 
-GitHub Pages: unter *Settings → Pages* als Quelle „GitHub Actions“ wählen, dann unter *Actions → Pages → Run
-workflow* veröffentlichen ([`.github/workflows/pages.yml`](.github/workflows/pages.yml)). Bei privaten Repositories
-setzt Pages einen kostenpflichtigen GitHub-Plan voraus.
+GitHub Pages: Jeder Push auf `main` baut, testet und veröffentlicht die Seite automatisch
+([`.github/workflows/pages.yml`](.github/workflows/pages.yml)); von Hand geht es unter *Actions → Pages → Run
+workflow*. Voraussetzung: unter *Settings → Pages* ist als Quelle „GitHub Actions“ gewählt.
