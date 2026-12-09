@@ -1,0 +1,646 @@
+{
+ "quelle": "Regelsatz „Heute“ (DEV-001): heutige Ortsnamen und Staaten, Zollstationen nur an Grenzen zu Staaten außerhalb der EU-Zollunion. Positionen in Pixeln der Originalkarte.",
+ "staedte": [
+  {
+   "nr": 1,
+   "name": "Paris",
+   "land": 1
+  },
+  {
+   "nr": 2,
+   "name": "Metz",
+   "land": 1
+  },
+  {
+   "nr": 3,
+   "name": "Brüssel",
+   "land": 3
+  },
+  {
+   "nr": 4,
+   "name": "Luxemburg",
+   "land": 2
+  },
+  {
+   "nr": 5,
+   "name": "Rotterdam",
+   "land": 4
+  },
+  {
+   "nr": 6,
+   "name": "Bozen",
+   "land": 8
+  },
+  {
+   "nr": 7,
+   "name": "Zagreb",
+   "land": 9
+  },
+  {
+   "nr": 8,
+   "name": "Salzburg",
+   "land": 7
+  },
+  {
+   "nr": 9,
+   "name": "Wien",
+   "land": 7
+  },
+  {
+   "nr": 10,
+   "name": "München",
+   "land": 5
+  },
+  {
+   "nr": 11,
+   "name": "Stuttgart",
+   "land": 5
+  },
+  {
+   "nr": 12,
+   "name": "Nürnberg",
+   "land": 5
+  },
+  {
+   "nr": 13,
+   "name": "Frankfurt",
+   "land": 5
+  },
+  {
+   "nr": 14,
+   "name": "Köln",
+   "land": 5
+  },
+  {
+   "nr": 15,
+   "name": "Hannover",
+   "land": 5
+  },
+  {
+   "nr": 16,
+   "name": "Wilhelmshaven",
+   "land": 5
+  },
+  {
+   "nr": 17,
+   "name": "Bremen",
+   "land": 5
+  },
+  {
+   "nr": 18,
+   "name": "Hamburg",
+   "land": 5
+  },
+  {
+   "nr": 19,
+   "name": "Rostock",
+   "land": 5
+  },
+  {
+   "nr": 20,
+   "name": "Berlin",
+   "land": 5
+  },
+  {
+   "nr": 21,
+   "name": "Prag",
+   "land": 13
+  },
+  {
+   "nr": 22,
+   "name": "Brno",
+   "land": 13
+  },
+  {
+   "nr": 23,
+   "name": "Budapest",
+   "land": 12
+  },
+  {
+   "nr": 24,
+   "name": "Gdańsk",
+   "land": 14
+  },
+  {
+   "nr": 25,
+   "name": "Poznań",
+   "land": 14
+  },
+  {
+   "nr": 26,
+   "name": "Warschau",
+   "land": 14
+  },
+  {
+   "nr": 27,
+   "name": "Calais",
+   "land": 1
+  },
+  {
+   "nr": 28,
+   "name": "Reims",
+   "land": 1
+  },
+  {
+   "nr": 29,
+   "name": "Nancy",
+   "land": 1
+  },
+  {
+   "nr": 30,
+   "name": "Mulhouse",
+   "land": 1
+  },
+  {
+   "nr": 31,
+   "name": "Dijon",
+   "land": 1
+  },
+  {
+   "nr": 32,
+   "name": "Lyon",
+   "land": 1
+  },
+  {
+   "nr": 33,
+   "name": "Clermont-Ferrand",
+   "land": 1
+  },
+  {
+   "nr": 34,
+   "name": "Troyes",
+   "land": 1
+  },
+  {
+   "nr": 35,
+   "name": "Antwerpen",
+   "land": 3
+  },
+  {
+   "nr": 36,
+   "name": "Den Haag",
+   "land": 4
+  },
+  {
+   "nr": 37,
+   "name": "Amsterdam",
+   "land": 4
+  },
+  {
+   "nr": 38,
+   "name": "Groningen",
+   "land": 4
+  },
+  {
+   "nr": 39,
+   "name": "Basel",
+   "land": 6
+  },
+  {
+   "nr": 40,
+   "name": "Zürich",
+   "land": 6
+  },
+  {
+   "nr": 41,
+   "name": "Genf",
+   "land": 6
+  },
+  {
+   "nr": 42,
+   "name": "Turin",
+   "land": 8
+  },
+  {
+   "nr": 43,
+   "name": "Padua",
+   "land": 8
+  },
+  {
+   "nr": 44,
+   "name": "Mailand",
+   "land": 8
+  },
+  {
+   "nr": 45,
+   "name": "Venedig",
+   "land": 8
+  },
+  {
+   "nr": 46,
+   "name": "Bergamo",
+   "land": 8
+  },
+  {
+   "nr": 47,
+   "name": "Triest",
+   "land": 8
+  },
+  {
+   "nr": 48,
+   "name": "Rijeka",
+   "land": 9
+  },
+  {
+   "nr": 49,
+   "name": "Belgrad",
+   "land": 10
+  },
+  {
+   "nr": 50,
+   "name": "Timișoara",
+   "land": 11
+  },
+  {
+   "nr": 51,
+   "name": "Arad",
+   "land": 11
+  },
+  {
+   "nr": 52,
+   "name": "Oradea",
+   "land": 11
+  },
+  {
+   "nr": 53,
+   "name": "Szeged",
+   "land": 12
+  },
+  {
+   "nr": 54,
+   "name": "Pécs",
+   "land": 12
+  },
+  {
+   "nr": 55,
+   "name": "Ostrava",
+   "land": 13
+  },
+  {
+   "nr": 56,
+   "name": "Krakau",
+   "land": 14
+  },
+  {
+   "nr": 57,
+   "name": "Katowice",
+   "land": 14
+  },
+  {
+   "nr": 58,
+   "name": "Łódź",
+   "land": 14
+  },
+  {
+   "nr": 59,
+   "name": "Toruń",
+   "land": 14
+  },
+  {
+   "nr": 60,
+   "name": "Kaliningrad",
+   "land": 15
+  },
+  {
+   "nr": 61,
+   "name": "Szczecin",
+   "land": 14
+  },
+  {
+   "nr": 62,
+   "name": "Magdeburg",
+   "land": 5
+  },
+  {
+   "nr": 63,
+   "name": "Leipzig",
+   "land": 5
+  },
+  {
+   "nr": 64,
+   "name": "Dresden",
+   "land": 5
+  },
+  {
+   "nr": 65,
+   "name": "Erfurt",
+   "land": 5
+  },
+  {
+   "nr": 66,
+   "name": "Kiel",
+   "land": 5
+  },
+  {
+   "nr": 67,
+   "name": "Lübeck",
+   "land": 5
+  },
+  {
+   "nr": 68,
+   "name": "Oldenburg",
+   "land": 5
+  },
+  {
+   "nr": 69,
+   "name": "Osnabrück",
+   "land": 5
+  },
+  {
+   "nr": 70,
+   "name": "Hildesheim",
+   "land": 5
+  },
+  {
+   "nr": 71,
+   "name": "Essen",
+   "land": 5
+  },
+  {
+   "nr": 72,
+   "name": "Düsseldorf",
+   "land": 5
+  },
+  {
+   "nr": 73,
+   "name": "Koblenz",
+   "land": 5
+  },
+  {
+   "nr": 74,
+   "name": "Mainz",
+   "land": 5
+  },
+  {
+   "nr": 75,
+   "name": "Würzburg",
+   "land": 5
+  },
+  {
+   "nr": 76,
+   "name": "Saarbrücken",
+   "land": 5
+  }
+ ],
+ "laender": [
+  {
+   "nr": 1,
+   "name": "Frankreich",
+   "zollunion": true,
+   "nachbarn": [
+    2,
+    3,
+    5,
+    6,
+    8
+   ]
+  },
+  {
+   "nr": 2,
+   "name": "Luxemburg",
+   "zollunion": true,
+   "nachbarn": [
+    1,
+    3,
+    5
+   ]
+  },
+  {
+   "nr": 3,
+   "name": "Belgien",
+   "zollunion": true,
+   "nachbarn": [
+    1,
+    2,
+    4,
+    5
+   ]
+  },
+  {
+   "nr": 4,
+   "name": "Niederlande",
+   "zollunion": true,
+   "nachbarn": [
+    3,
+    5
+   ]
+  },
+  {
+   "nr": 5,
+   "name": "Deutschland",
+   "zollunion": true,
+   "nachbarn": [
+    1,
+    2,
+    3,
+    4,
+    6,
+    7,
+    13,
+    14
+   ]
+  },
+  {
+   "nr": 6,
+   "name": "Schweiz",
+   "zollunion": false,
+   "nachbarn": [
+    1,
+    5,
+    7,
+    8
+   ]
+  },
+  {
+   "nr": 7,
+   "name": "Österreich",
+   "zollunion": true,
+   "nachbarn": [
+    5,
+    6,
+    8,
+    13,
+    12,
+    9
+   ]
+  },
+  {
+   "nr": 8,
+   "name": "Italien",
+   "zollunion": true,
+   "nachbarn": [
+    1,
+    6,
+    7,
+    9
+   ]
+  },
+  {
+   "nr": 9,
+   "name": "Kroatien",
+   "zollunion": true,
+   "nachbarn": [
+    8,
+    7,
+    12,
+    10
+   ]
+  },
+  {
+   "nr": 10,
+   "name": "Serbien",
+   "zollunion": false,
+   "nachbarn": [
+    9,
+    12,
+    11
+   ]
+  },
+  {
+   "nr": 11,
+   "name": "Rumänien",
+   "zollunion": true,
+   "nachbarn": [
+    10,
+    12
+   ]
+  },
+  {
+   "nr": 12,
+   "name": "Ungarn",
+   "zollunion": true,
+   "nachbarn": [
+    7,
+    9,
+    10,
+    11,
+    13,
+    14
+   ]
+  },
+  {
+   "nr": 13,
+   "name": "Tschechien",
+   "zollunion": true,
+   "nachbarn": [
+    5,
+    7,
+    14,
+    12
+   ]
+  },
+  {
+   "nr": 14,
+   "name": "Polen",
+   "zollunion": true,
+   "nachbarn": [
+    5,
+    13,
+    15,
+    12
+   ]
+  },
+  {
+   "nr": 15,
+   "name": "Russland (Kaliningrad)",
+   "zollunion": false,
+   "nachbarn": [
+    14
+   ]
+  }
+ ],
+ "zoll": [
+  {
+   "nr": 1,
+   "original": 9,
+   "x": 163,
+   "y": 310,
+   "grenze": [
+    1,
+    6
+   ],
+   "ort": "Genf/Bardonnex"
+  },
+  {
+   "nr": 2,
+   "original": 12,
+   "x": 213,
+   "y": 287,
+   "grenze": [
+    5,
+    6
+   ],
+   "ort": "Basel/Weil am Rhein"
+  },
+  {
+   "nr": 3,
+   "original": 13,
+   "x": 252,
+   "y": 311,
+   "grenze": [
+    7,
+    6
+   ],
+   "ort": "St. Margrethen"
+  },
+  {
+   "nr": 4,
+   "original": 11,
+   "x": 223,
+   "y": 352,
+   "grenze": [
+    8,
+    6
+   ],
+   "ort": "Chiasso"
+  },
+  {
+   "nr": 5,
+   "original": 18,
+   "x": 568,
+   "y": 359,
+   "grenze": [
+    11,
+    10
+   ],
+   "ort": "Moravița/Vatin"
+  },
+  {
+   "nr": 6,
+   "original": null,
+   "x": 548,
+   "y": 350,
+   "grenze": [
+    12,
+    10
+   ],
+   "ort": "Röszke/Horgoš"
+  },
+  {
+   "nr": 7,
+   "original": null,
+   "x": 495,
+   "y": 372,
+   "grenze": [
+    9,
+    10
+   ],
+   "ort": "Bajakovo/Batrovci"
+  },
+  {
+   "nr": 8,
+   "original": null,
+   "x": 525,
+   "y": 9,
+   "grenze": [
+    14,
+    15
+   ],
+   "ort": "Grzechotki/Mamonowo"
+  }
+ ],
+ "waren_umbenannt": {
+  "Videorecorder": "Spielkonsolen",
+  "Oel": "Heizöl"
+ }
+}

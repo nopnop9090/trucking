@@ -46,14 +46,16 @@ Drei Stufen werden aus den Zählern des LKWs berechnet (jeweils die höchste zut
 
 **Reifen** aus Reifen-km: < 5 000 → 1; > 5 000 → 2; > 8 000 → 3; > 10 500 → 4; > 13 000 → 5; > 15 500 → 6; > 17 000 → 7; > 19 999 → 8.
 Texte 1–8: sehr gut, gut, befriedigend, ausreichend, angenagtes Profil, kaum Profil, glatt wie ein Aal, schrecklich.
-(Genau 5 000 km ergibt keine neue Stufe; der vorherige Wert bleibt stehen. **unsicher**, Sonderfall.)
+(Genau 5 000 Reifen-km bzw. genau 50 Verschleißpunkte ergeben keine Stufe; die Variable behält den Wert der letzten Berechnung,
+auch eines anderen LKWs `[0xe714]` `[0xe8c2]`. Das Remake setzt dann Stufe 1, DEV-006.)
 
 **TÜV** aus Verschleißpunkten: < 50 → 1; > 50 → 2; > 100 → 3; > 250 → 4; > 550 → 5; > 700 → 6; > 850 → 7; > 1 000 → 8.
 Texte: sehr gut, gut, befriedigend, ausreichend, mangelhaft, riskant, baldige Stillegung erforderlich, TÜV - Schock.
 
 **Kilometerstufe** aus Tacho: ≤ 5 000 → 0; > 5 000 → 1; > 25 000 → 2; > 40 000 → 3; > 75 000 → 4; > 100 000 → 5.
 Bei Stufe 4: „LKW wird bald Stillgelegt! Sehr hohe Kilometerleistung!“; bei Stufe 5 wird der LKW beim Ansehen der
-Info sofort stillgelegt (entfernt wie beim Verkauf, ohne Erlös) `[0x4e86]`.
+Info sofort stillgelegt (entfernt ohne Erlös) `[0x4e86]`. Dabei vergisst das Original, die Abgabe des LKWs von den Abgaben
+abzuziehen `[0x4f16]`–`[0x5044]`: sie wird weiter jede Runde fällig (im Regelsatz „Heute“ behoben, DEV-001).
 
 Verschleißpunkte entstehen durch: +8 je LKW zu Beginn jedes eigenen Zuges, nach jeder Fahrt + INT(gefahrene km / km/h),
 Reifenpanne +1, Ereignisse (+112 Gefängnis, +24 Lackierung).

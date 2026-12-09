@@ -30,7 +30,8 @@ Nach jeder Fahrt und nach „Weiter“ läuft folgender Ablauf:
    - Kapital < 0: Zinsen = INT(Kapital / 100 × 2), also 2 % des negativen Kapitals, werden abgezogen. Sonst Zinsen 0 `[0x2f1a]`.
    - Abgaben pro Runde werden abgezogen `[0x2f94]`.
    - Aktueller Standort = 1.
-4. Hauptmenü zeichnen. Dabei wird jedes Mal ein neuer Dieselpreis gewürfelt (siehe unten) `[0x2fd2]`.
+4. Auftragszähler und gewählter Auftrag = 0 `[0x2fca]` (auch ohne Spielerwechsel).
+5. Hauptmenü zeichnen. Dabei wird jedes Mal ein neuer Dieselpreis gewürfelt (siehe unten) `[0x2fd2]`.
 
 Hinweis: Ein Spieler ohne LKW kommt trotzdem ins Menü (er hat Fahrtzähler 1 und 0 LKWs, die Prüfung
 findet erst nach seiner Aktion statt).
@@ -42,7 +43,7 @@ Felder (Klickbereiche in Pixeln stehen jeweils an der genannten Adresse):
 | Feld | Wirkung | Quelle |
 |---|---|---|
 | Kopfkasten (Name, Firma, Abgaben, Dispokredit, Zinsen; Runde, Spieler, Auftrag, LKWs, Fahrt) | Klick: Übersicht aller Spieler (Name, Firma, Kapital, Kredit bis, LKWs, Standorte, Punkte) | `[0x577a]` |
-| Standortliste (max. 4) | Klick wählt den aktuellen Standort | `[0x531e]` |
+| Standortliste (max. 4) | Klick wählt den aktuellen Standortplatz, auch einen freien | `[0x531e]` |
 | WEITER | Zug beenden. Kosten 10 000, davon 5 000 in den Jackpot. (Die Anleitung nennt 5 000.) | `[0x3e2c]` |
 | ROUTE | Routenkarte, siehe [route.md](route.md) | `[0x5a20]` |
 | SPIEL load/save | Spielstand laden/speichern | `[0x3f36]` |
@@ -50,7 +51,7 @@ Felder (Klickbereiche in Pixeln stehen jeweils an der genannten Adresse):
 | Dieselpreis | Anzeige | |
 | LKW kauf/verkauf | LKW-Laden, siehe [lkw.md](lkw.md) | `[0xa9cc]` |
 | Show Yuppi Hall | Bestenliste anzeigen | `[0x4058]` |
-| AUFTRÄGE | Vier neue Aufträge. Höchstens viermal pro Zug (Zähler „Auftrag #“), danach Meldung „Keine weiteren Aufträge – Wähle WEITER“ | `[0x40bc]` |
+| AUFTRÄGE | Vier neue Aufträge. Der Zähler „Auftrag #“ wird vor dem Erzeugen erhöht; erreicht er 4, kommt „Keine weiteren Aufträge – Wähle WEITER“ und er bleibt bei 3. Also höchstens **dreimal** zwischen zwei Aktionen. Nach jeder Fahrt und nach WEITER werden Zähler und Auftragswahl auf 0 gesetzt `[0x2fca]` | `[0x40bc]` |
 | STANDORTE | Standortkarte, siehe [standorte.md](standorte.md) | `[0x421a]` |
 | Auftragsfeld | Klick wählt einen der vier Aufträge (wird invers) | `[0x5542]` |
 | LKW-Tabelle (4 Zeilen: Name, Besitz 1/0 mit `*` wenn gefahren, Diesel, Tacho) | Klick auf Diesel: tanken; Klick auf Namen: LKW-Info | `[0x4446]` |
