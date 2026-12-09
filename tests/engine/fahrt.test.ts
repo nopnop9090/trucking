@@ -41,7 +41,8 @@ describe('Fahrt ohne Zwischenfälle (fahrt.md)', () => {
     expect(s.kapital).toBe(100000 - 59 + 9000 - 900 - 169 - 1210);
     expect(spiel.jackpot).toBe(5000 + 900);
     expect([l.tacho, l.reifenKm, l.verschleiss]).toEqual([615, 615, 5 + 8]);
-    expect(texte(b)).toContain('RÜCKFAHRT-KOSTEN : 59 DM   Für 239 Km');
+    expect(texte(b)).toContain('RÜCKFAHRT-KOSTEN : 59 DM');
+    expect(texte(b)).toContain('Für 239 Km');
     expect(texte(b)).toContain('Steuerabzug : 10 % der Frachtrate');
     expect(b.nach.spielerwechsel).toBe(true);
     expect(spiel.runde).toBe(2);
@@ -58,8 +59,7 @@ describe('Fahrt ohne Zwischenfälle (fahrt.md)', () => {
     const { spiel, rng, route: r } = standard();
     rng.dazu(150, 58, 0, 99, 99, 0, 201, 49, 99, 99, 9);
     const b = fahren(spiel, r, { versichern: false });
-    expect(texte(b)).toContain('# REIFENPANNE #');
-    expect(texte(b)).toContain('Kosten : 74 DM');
+    expect(texte(b)).toContain('# REIFENPANNE #     : 74 DM');
     expect(spiel.jackpot).toBe(5000 + 74 + 900);
   });
 

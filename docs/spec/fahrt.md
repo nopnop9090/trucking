@@ -35,8 +35,8 @@ Nach „GO“ und den Prüfungen aus [route.md](route.md). Bezeichnungen: *Typ* 
      Kapital −1 000, Jackpot +1 000, Vorrat = 0, **Fahrt abgebrochen** (weiter mit Abschnitt 3).
 4. **Reifenstrafe** (RANDOM(100) wird immer gezogen): wenn Reifen×10 > RANDOM(100) und Reifen×10 > 30: Strafe Typ × Reifen×10, in den Jackpot `[0x7e80]`.
 5. **TÜV-Ordnungsstrafe**: wenn TÜV×10 > RANDOM(100) und TÜV×10 > 40: Strafe Typ × TÜV×10, in den Jackpot `[0x803c]`.
-6. **Motorschaden**: wenn km-Stufe×10 > 20 und > RANDOM(100) (RANDOM nur, wenn > 20): Kosten 100 + RANDOM(500) + RANDOM(15) × km-Stufe×10 + 1
-   (**unsicher**, Klammerung des letzten Summanden), in den Jackpot `[0x81fc]`.
+6. **Motorschaden**: wenn km-Stufe×10 > 20 und > RANDOM(100) (RANDOM nur, wenn > 20): Kosten 100 + RANDOM(500) + (RANDOM(15) × km-Stufe×10) + 1,
+   in den Jackpot `[0x81fc]`. Klammerung im Maschinencode bestätigt: RANDOM(15) wird mit km-Stufe×10 multipliziert, danach 1 addiert `[0x82c0–0x82fc]`.
 7. **Punkt anzeigen** `[0x8416]`:
    - Zollstation: „Ziel: ZOLL DM:“ Zoll bezahlen (in den Jackpot), aber 0 DM, solange die Ware noch nicht geladen ist.
    - Stadt: Ist es die Startstadt des Auftrags → Ware geladen. Ist es die Zielstadt → Ware geliefert. Beide Merker sind

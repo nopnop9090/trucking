@@ -24,7 +24,7 @@ Nach jeder Fahrt und nach „Weiter“ läuft folgender Ablauf:
 2. Ist die Rennschwelle kleiner als der Jackpot, findet das LKW-Rennen statt `[0x2e04]`.
 3. Hat der Spieler weniger LKWs als der Fahrtzähler (alle LKWs gefahren oder „Weiter“ gewählt), ist der nächste Spieler dran `[0x2e2a]`:
    - Spielernummer +1. Nach dem letzten Spieler wieder Spieler 1, **Runde +1** `[0x2e7e]`.
-   - Ein interner Rundenzähler wird mitgezählt. Erreicht er 10, wird einmalig die Bestenliste aktualisiert `[0x2eb4]` (siehe [punkte.md](punkte.md)). Der Zähler wird danach nicht zurückgesetzt, die Bestenliste wird also nur nach der 10. Runde eingetragen. **unsicher**, ob gewollt.
+   - Ein interner Rundenzähler wird mitgezählt. Erreicht er 10, wird einmalig die Bestenliste aktualisiert `[0x2eb4]` (siehe [punkte.md](punkte.md)). Der Zähler wird danach nicht zurückgesetzt, die Bestenliste wird also nur nach der 10. Runde eingetragen. Im Maschinencode bestätigt: Der Zähler wird nur beim Laden eines Spielstands gesetzt `[0xd5aa]` und nirgends zurückgesetzt; die Bestenliste wird an keiner anderen Stelle aktualisiert (einziger Aufruf von `[0xf89e]`). Ob das gewollt war, bleibt offen; das Remake übernimmt es.
    - Fahrtzähler = 1.
    - Besitzt der neue Spieler LKWs: jeder LKW bekommt 8 Verschleißpunkte, und alle LKWs sind wieder fahrbereit `[0xe5c2]`.
    - Kapital < 0: Zinsen = INT(Kapital / 100 × 2), also 2 % des negativen Kapitals, werden abgezogen. Sonst Zinsen 0 `[0x2f1a]`.

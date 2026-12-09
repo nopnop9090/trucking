@@ -58,6 +58,12 @@ Vorbild ist das Remake von „Knack den Tresor“ (gleiches Vorgehen, gleiche We
 - Abweichungen in DEVIATIONS.md vervollständigen.
 - Statische Seite bauen, README mit Spielanleitung.
 
+**Erledigt (09.12.2026):** Im Emulator nachgespielt (Start, Standort, LKW-Laden, Aufträge mit km, eine Fahrt mit
+Panne, Strafe und Rückfahrt, Folgerunde mit Abgaben, Punkten und Jackpot): alle Zahlen und Texte passen. Dabei
+gefunden und behoben: Punkte werden im Original bei jeder Rückkehr ins Hauptmenü neu berechnet, also schon beim
+Start. Motorschaden-Formel und Bestenliste (nur nach Runde 10) im Maschinencode bestätigt. CI-Workflow für Tests und
+Build, Pages-Workflow zum manuellen Veröffentlichen.
+
 ## Entscheidungen
 
 | Datum | Entscheidung |

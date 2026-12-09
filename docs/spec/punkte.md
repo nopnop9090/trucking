@@ -7,7 +7,7 @@ Wird bei Kauf, Verkauf, Stilllegung und Verlust angepasst.
 
 ## Punkte `[0xfad6]`
 
-Neu berechnet nach jeder Aktion (vor dem Spielerwechsel):
+Neu berechnet nach jeder Aktion (vor dem Spielerwechsel) `[0x2e00]` und für den Spieler am Zug bei jeder Rückkehr ins Hauptmenü `[0x2fd8]`, also auch gleich beim Spielstart (100 000 DM → 10 000 Punkte) `[EMU]`:
 
 Punkte = LKW-Punkte × 1 500 + (Kapital > 0 ? INT(Kapital / 10) : 0) + Anzahl Standorte × 2 000
 
