@@ -28,7 +28,9 @@ von Inhalten fortgeschrieben.
 | Spielidee, Regeln, Zahlenwerte | Bormann | Nachbau (`docs/spec/`, `data/*.json`) | F1 |
 | Städte- und Warenlisten, Ereignistexte, Meldungen | Bormann | Übernahme, sprachlich unverändert | F1 |
 | Bilder `*.PIC` (Titel, Karte, Standortkarte, LKW-Laden, Desktop), Sprites | Bormann | Nur Referenz; höchstens optionaler Retro-Modus | F2 |
-| Karte im Remake | Neu, auf Grundlage von Natural Earth (gemeinfrei) | Kartengrundlage | – |
+| Karte im Remake | Neu gezeichnet aus Natural Earth 1:50m (Ländergrenzen) und 1:10m (Bundesländer für BRD/DDR); Natural Earth ist gemeinfrei (naturalearthdata.com, „public domain“) | `src/ui/karte_pfade.ts`, erzeugt mit `tools/map/make_karte.py`; die Geometrie ist so verzerrt, dass die 76 Städte auf ihren Originalpixeln liegen. Die Shapefiles selbst liegen nicht im Repository | – |
+| Badge „Developed by AI, not by humans“ | notbyhumans.fyi; laut Website frei für private und kommerzielle Nutzung, einzige Bedingung: die Aussage muss zutreffen; Verlinkung erbeten | Unveränderte lokale Kopie in `public/badges/`, in der Fußzeile mit Link auf https://notbyhumans.fyi. Keine Anfrage an fremde Server beim Spielen | – |
+| LKW-Grafiken, Icons, Gestaltung der Oberfläche | Neu für das Remake | Eigene SVGs (`src/ui/bildschirme/`, `tools/icons/icon.svg`) | – |
 | Anleitung `TRUCKING.INF`, Titelbild `TITEL.PIC` | Bormann | Im Repository als Teil der Archivversion; Anschrift und Bankverbindung des Autors entfernt (im Text ersetzt, im Bild weiß überschrieben) | – |
 | Spielstand `TRU.JUP`, Bestenliste `TRUCKER.HC` | Spieler der Archivdiskette | Im Repository; Vornamen der früheren Spieler durch ANNA und BERND ersetzt | – |
 | Screenshots `grab0001/0002.png` | Emulator-Aufnahmen des Projektinhabers | Spielername im Bild durch ANNA ersetzt | – |

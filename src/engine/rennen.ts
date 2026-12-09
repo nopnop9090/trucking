@@ -11,6 +11,8 @@ export interface RennErgebnis {
   /** Vorrücken je Schritt und Teilnehmer; im letzten Schritt fehlen die Teilnehmer nach dem Sieger */
   schritte: number[][];
   sieger: number;
+  /** Jackpot, um den gefahren wurde */
+  jackpot: number;
   /** ausgezahlter Jackpot, 0 wenn der ATARI gewinnt */
   gewinn: number;
   meldung: string;
@@ -55,7 +57,8 @@ export function rennenAustragen(spiel: Spiel): RennErgebnis {
     }
     schritte.push(schritt);
   }
-  const gewinn = sieger < n ? spiel.jackpot : 0;
+  const topf = spiel.jackpot;
+  const gewinn = sieger < n ? topf : 0;
   if (sieger < n) spiel.spieler[sieger]!.kapital += gewinn;
   spiel.jackpot = regeln(spiel).jackpotStart;
   spiel.rennenAb = neueRennschwelle(spiel);
@@ -63,6 +66,7 @@ export function rennenAustragen(spiel: Spiel): RennErgebnis {
     teilnehmer,
     schritte,
     sieger,
+    jackpot: topf,
     gewinn,
     meldung: `Sieger des Rennens\nund des JACKPOTS\nist : ${teilnehmer[sieger]}`,
   };

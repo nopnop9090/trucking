@@ -67,7 +67,7 @@ Karte haben: Italien/Österreich – Kroatien, Tschechien/Polen – Ungarn):
   Grenze** sein, sonst „Sie haben den Zoll vergessen!“.
 - Zwei Zollstationen hintereinander bleiben verboten; höchstens 11 Punkte.
 
-Zollstationen:
+Zollstationen (neue Positionen aus der geografischen Lage des Grenzübergangs über dieselbe Abbildung wie die Karte, `tools/map/make_karte.py`):
 
 | Nr | Grenzübergang | Grenze | Position | Herkunft |
 |---|---|---|---|---|
@@ -76,9 +76,9 @@ Zollstationen:
 | 3 | St. Margrethen | Österreich – Schweiz | (252, 311) | Original Nr. 13 |
 | 4 | Chiasso | Italien – Schweiz | (223, 352) | Original Nr. 11 |
 | 5 | Moravița/Vatin | Rumänien – Serbien | (568, 359) | Original Nr. 18 |
-| 6 | Röszke/Horgoš | Ungarn – Serbien | (548, 350) | neu |
-| 7 | Bajakovo/Batrovci | Kroatien – Serbien | (495, 372) | neu |
-| 8 | Grzechotki/Mamonowo | Polen – Russland (Kaliningrad) | (525, 9) | neu |
+| 6 | Röszke/Horgoš | Ungarn – Serbien | (549, 333) | neu |
+| 7 | Bajakovo/Batrovci | Kroatien – Serbien | (498, 370) | neu |
+| 8 | Grzechotki/Mamonowo | Polen – Russland (Kaliningrad) | (538, 16) | neu |
 
 ## Maut
 

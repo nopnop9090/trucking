@@ -12,3 +12,5 @@ Jede bewusste Abweichung des Remakes vom Original bekommt hier einen Eintrag.
 | DEV-006 | LKW-Zustand | Genau 5 000 Reifen-km bzw. 50 Verschleißpunkte übernehmen die Stufe der letzten Berechnung | Stufe 1 | Wert hängt sonst von einem anderen LKW ab |
 | DEV-007 | Route | GO ohne Punkt wertet alte Routenfelder aus | Fahrt ohne Punkte (weder geladen noch geliefert) | Zustand ohne Bedeutung |
 | DEV-008 | Reifenpanne | `RANDOM(km)` auch bei einer Teilstrecke von 0 km | `RANDOM(max(km, 1))` | `RANDOM(0)` ist nicht definiert |
+| DEV-009 | Route | Ein unzulässiger Punkt (z. B. Grenze ohne Zoll) verwirft die ganze Route, sie muss neu eingegeben werden | Die Meldung des Originals erscheint, die Route bleibt bis zum letzten gültigen Punkt erhalten; zusätzlich „Rückgängig“ für den letzten Punkt | Auf dem Handy ist das Neutippen langer Routen mühsam; Kosten und Regeln ändern sich nicht |
+| DEV-010 | Oberfläche | Monochrome GEM-Oberfläche 640 × 400 mit Maus, Pixelkarte | Neu gestaltete Oberfläche für Desktop und Handy, Karte aus Natural Earth mit Zoom, Spielstand automatisch im Browser | Mobile Nutzung; die Spielregeln bleiben unverändert |
