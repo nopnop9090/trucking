@@ -1,8 +1,9 @@
-# Veröffentlichung als statische Seite auf GitHub Pages.
-# Nur manuell starten (Actions → Pages → Run workflow), nachdem unter Settings → Pages
-# als Quelle „GitHub Actions“ gewählt ist.
+# Veröffentlichung als statische Seite auf GitHub Pages (Settings → Pages → Quelle „GitHub Actions“).
+# Läuft automatisch bei jedem Push auf main, zusätzlich von Hand über Actions → Pages → Run workflow.
 name: Pages
 on:
+  push:
+    branches: [main]
   workflow_dispatch:
 permissions:
   contents: read
