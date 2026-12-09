@@ -157,7 +157,7 @@ export function fahren(spiel: Spiel, route: Route, opt: FahrtOptionen): Fahrtber
     const diesel = Math.floor((t.verbrauch * p.km) / 100);
     if (spiel.rng.random(Math.max(p.km, 1)) > 200) {
       const kosten = r.betrag(25 + spiel.rng.random(typ * 25));
-      out.push(bericht('# REIFENPANNE #'), bericht(`Kosten : ${g(kosten)}`));
+      out.push(bericht(`# REIFENPANNE #     : ${g(kosten)}`));
       zahlen(kosten, true);
       l.verschleiss += 1;
     }
@@ -306,7 +306,7 @@ export function fahren(spiel: Spiel, route: Route, opt: FahrtOptionen): Fahrtber
   }
 
   if (rueckfahrt) {
-    out.push(bericht(`RÜCKFAHRT-KOSTEN : ${g(rueckKosten)}   Für ${rueckKm} Km`));
+    out.push(bericht(`RÜCKFAHRT-KOSTEN : ${g(rueckKosten)}`), bericht(`Für ${rueckKm} Km`));
     sp.kapital -= rueckKosten;
     if (maut > 0 && rueckKm > 0) {
       const m = Math.floor((rueckKm * maut) / 100);

@@ -65,6 +65,7 @@ export function neuesSpiel(opt: SpielOptionen): Spiel {
   };
   spiel.rennenAb = neueRennschwelle(spiel);
   dieselpreisWuerfeln(spiel);
+  for (const s of spiel.spieler) punkteBerechnen(spiel, s);
   return spiel;
 }
 
@@ -138,6 +139,8 @@ export function nachAktion(spiel: Spiel): NachAktion {
   spiel.auftragZaehler = 0;
   spiel.auftragWahl = null;
   spiel.auftraege = [];
+  // Rückkehr ins Hauptmenü `[0x2fd8]`: Punkte des (neuen) Spielers am Zug
+  punkteBerechnen(spiel);
   return ergebnis;
 }
 

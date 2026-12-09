@@ -3,7 +3,7 @@ import { auftraegeErzeugen, auftragWaehlen, ware } from '../../engine/auftraege'
 import { eintragen } from '../../engine/bestenliste';
 import { stadt } from '../../engine/karte';
 import { checkUp, lkwInfo, reifenText, reifenWechseln, tanken, tuevText } from '../../engine/lkw';
-import { dieselpreisWuerfeln, platzWaehlen, titel as titelText, weiter, type NachAktion } from '../../engine/spiel';
+import { dieselpreisWuerfeln, platzWaehlen, punkteBerechnen, titel as titelText, weiter, type NachAktion } from '../../engine/spiel';
 import type { App } from '../app';
 import { fenster, frage, meldung, zweiKnoepfe } from '../dialog';
 import { h } from '../dom';
@@ -18,6 +18,7 @@ import { titel } from './start';
 
 /** Hauptmenü zeigen; wie im Original wird dabei ein neuer Dieselpreis gewürfelt `[0x2fd2]`. */
 export function zumMenue(app: App): void {
+  punkteBerechnen(app.s); // [0x2fd8] bei jeder Rückkehr ins Hauptmenü
   dieselpreisWuerfeln(app.s);
   app.speichern();
   app.zeige(menue);
