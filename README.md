@@ -1,5 +1,11 @@
 # TRUCKING – Browser-Remake
 
+[![▶ Jetzt spielen](https://img.shields.io/badge/%E2%96%B6%20Jetzt%20spielen-im%20Browser-c3953a?style=for-the-badge)](https://nopnop9090.github.io/trucking/)
+
+**[▶ Hier klicken und spielen: nopnop9090.github.io/trucking](https://nopnop9090.github.io/trucking/)** – läuft im Browser auf Desktop und Handy, ohne Installation.
+
+![Routenplanung im Modus „Original 1988“](docs/screens/route.png)
+
 Remake des Atari-ST-Wirtschaftsspiels „TRUCKING – Trans-Europa, The Trucking Game“ von Martin Bormann (1988,
 als PD-Software/Freeware verbreitet) für den Browser, auf Desktop, Tablet und Smartphone. Als Spediteur kaufen bis zu fünf Spieler
 LKWs, wählen Standorte, nehmen Aufträge an und planen Routen quer durch Mitteleuropa, mit Zoll, Pannen, Sabotage und
