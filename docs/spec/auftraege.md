@@ -3,7 +3,8 @@
 Klick auf „AUFTRÄGE“ erzeugt vier neue Aufträge (höchstens viermal pro Zug, siehe [ablauf.md](ablauf.md)).
 Ein Auftrag wird durch Klick ins Auftragsfeld gewählt; es gilt immer nur der zuletzt gewählte.
 
-Je Auftrag i = 1 … 4:
+Zwei Schleifen: erst je Auftrag i = 1 … 4 die Schritte 1–3, danach in einer zweiten Schleife je Auftrag die Schritte 4–6 `[0xf07c]`.
+Die Reihenfolge der Zufallszahlen ist also: Ware, (LKW), RANDOM(3000) für alle vier Aufträge, dann von, nach je Auftrag.
 
 1. **Ware**: w = 1 + RANDOM(42) aus [`data/waren.json`](../../data/waren.json) (`name`, `typ`, `wert`) `[DATA:254–379]`.
 2. **LKW-Typ und Warenwert** nach `typ` der Ware:
@@ -19,7 +20,7 @@ Je Auftrag i = 1 … 4:
    Faktor nach gewürfeltem LKW: Typ 1 × 2, Typ 2 × 7,5, Typ 3 × 25, Typ 4 × 40 `[0xee9a]`.
    Beispiele `[SCR]`: Möbel (typ 8, wert 1 000) → Street-Master, Wert 7 500; Äpfel (typ 5, wert 900) → Midi-Truck, Wert 1 800.
 3. **Grundangebot** = INT(Warenwert / 100 × 50) + RANDOM(3 000) `[0xf044]`.
-4. **Städte**: von = 1 + RANDOM(76), nach = 1 + RANDOM(76), neu gewürfelt, solange beide gleich sind `[0xf07c]`.
+4. **Städte**: von = 1 + RANDOM(76), nach = 1 + RANDOM(76); nur nach wird neu gewürfelt, solange beide gleich sind `[0xf07c]` `[0xf15a]`.
 5. **Entfernung** „ca. … Km“ = INT((|Δx| + |Δy|) × 2,3) mit den Kartenkoordinaten der beiden Städte `[0xf2f2]`.
 6. **Frachtangebot** = Grundangebot + INT(Entfernung / 2) `[0xf31a]`.
 

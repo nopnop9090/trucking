@@ -26,16 +26,16 @@ Nach „GO“ und den Prüfungen aus [route.md](route.md). Bezeichnungen: *Typ* 
 
 ## 2. Je Routenpunkt i = 1 … n `[0x784c]`
 
-1. Diesel der Teilstrecke = INT(Verbrauch × km(i) / 100).
+1. Diesel der Teilstrecke = INT(Verbrauch × km(i) / 100). Ab hier beginnt jeder Schleifendurchlauf `[0x784c]`.
 2. **Reifenpanne**, wenn RANDOM(km(i)) > 200: Kosten = 25 + RANDOM(Typ × 25), in den Jackpot; Verschleiß +1 `[0x78cc]`.
 3. Tank −= Diesel, verbrauchter Diesel += Diesel. Solange Tank ≤ 0 `[0x7af2]`:
    - Meldung „* DIESELVERBRAUCH *“ mit der verbrauchten Menge.
    - Reicht der Dieselvorrat des LKWs für den verbrauchten Diesel: Vorrat −= verbraucht, Tank += verbraucht, verbraucht = 0.
    - Sonst „Es ist nicht genug Diesel vorrätig, um den nächsten Ort zu erreichen. Abschleppkosten: 1000 DM“:
      Kapital −1 000, Jackpot +1 000, Vorrat = 0, **Fahrt abgebrochen** (weiter mit Abschnitt 3).
-4. **Reifenstrafe**: wenn Reifen×10 > RANDOM(100) und Reifen×10 > 30: Strafe Typ × Reifen×10, in den Jackpot `[0x7e80]`.
+4. **Reifenstrafe** (RANDOM(100) wird immer gezogen): wenn Reifen×10 > RANDOM(100) und Reifen×10 > 30: Strafe Typ × Reifen×10, in den Jackpot `[0x7e80]`.
 5. **TÜV-Ordnungsstrafe**: wenn TÜV×10 > RANDOM(100) und TÜV×10 > 40: Strafe Typ × TÜV×10, in den Jackpot `[0x803c]`.
-6. **Motorschaden**: wenn km-Stufe×10 > 20 und > RANDOM(100): Kosten 100 + RANDOM(500) + RANDOM(15) × km-Stufe×10 + 1
+6. **Motorschaden**: wenn km-Stufe×10 > 20 und > RANDOM(100) (RANDOM nur, wenn > 20): Kosten 100 + RANDOM(500) + RANDOM(15) × km-Stufe×10 + 1
    (**unsicher**, Klammerung des letzten Summanden), in den Jackpot `[0x81fc]`.
 7. **Punkt anzeigen** `[0x8416]`:
    - Zollstation: „Ziel: ZOLL DM:“ Zoll bezahlen (in den Jackpot), aber 0 DM, solange die Ware noch nicht geladen ist.
@@ -65,9 +65,11 @@ Nach „GO“ und den Prüfungen aus [route.md](route.md). Bezeichnungen: *Typ* 
 
 ## 3. Abrechnung `[0x8f06]`
 
-Fahrt durch Ereignis 20, 24, 25 beendet: Haftung, „Sie erhalten keine Frachtgebühr!“, Sabotagehinweis (s. u.), weiter bei *Laufende Kosten*.
+Fahrt durch Ereignis 20, 24, 25 beendet: Haftung, „Sie erhalten keine Frachtgebühr!“, Sabotagehinweis (s. u.), weiter bei *Laufende Kosten*
+(keine Rückfahrtkosten) `[0x900e]`.
 Ereignis 21: Haftung, LKW entfernt (Abgaben −, LKW-Punkte −, Anzahl −1), keine Fracht, **keine** laufenden Kosten.
-Abgeschleppt: „Sie erhalten keine Frachtgebühr!“, weiter bei *Laufende Kosten*.
+Abgeschleppt: „Sie erhalten keine Frachtgebühr!“, weiter bei *Laufende Kosten* (keine Rückfahrtkosten, kein Sabotagehinweis) `[0x949e]`.
+Abschleppen bricht sofort ab: der Punkt wird nicht mehr ausgewertet (keine Strafen, kein Zoll, kein Laden/Liefern) `[0x7adc]`.
 
 Sonst nach den Merkern `[0x94e6]`:
 
@@ -82,18 +84,23 @@ Dann in allen diesen Fällen (auch Ereignis 23):
 
 1. **Rückfahrtkosten** abziehen `[0x9d8c]`.
 2. **Sabotage erfolgreich** `[0x9db0]`: Meldung „SABOTAGE … die 1/2 Frachtrate erreicht das Konto des Saboteurs“.
-   Mit mehreren Spielern: Saboteur += INT(Angebot / 2), Jackpot += INT(Angebot / 4). Der Spieler erhält **keine** Fracht
-   (auch wenn er gar nicht geliefert hat, bekommt der Saboteur die halbe Rate).
+   Mit mehreren Spielern: Saboteur += INT(Angebot / 2), Jackpot += INT(Angebot / 4). Der Spieler erhält **keine** Fracht.
+   Das gilt nur nach „geladen und geliefert“ oder Ereignis 23: bei den drei Strafen oben läuft vorher der Sabotagehinweis
+   `[0xa5d2]`, der die Sabotage in jedem Fall auf 0 setzt (dann bekommt der Saboteur nichts).
 3. **Sabotage fehlgeschlagen**: Meldung „An den Saboteur: SABOTAGE nicht geglückt, ZAHLEN MÜSSEN SIE TROTZDEM“.
 4. **Fracht** (geladen und geliefert, ohne erfolgreiche Sabotage): Kapital += Angebot; Steuerabzug s = 1 + RANDOM(20) %:
    Kapital −= INT(Angebot / 100 × s), in den Jackpot `[0xa134]`.
 
-Sabotagehinweis bei abgebrochenen oder bestraften Fahrten: war die Sabotage fehlgeschlagen, erscheint
-„Sabotage wurde nicht durchgeführt, Geld wird nicht erstattet“, und sie gilt als erledigt `[0xa5d2]`.
+Sabotagehinweis bei abgebrochenen (20, 24, 25) oder bestraften Fahrten `[0xa5d2]`: war die Sabotage fehlgeschlagen, erscheint
+„Sabotage wurde nicht durchgeführt, Geld wird nicht erstattet“. Danach ist die Sabotage in jedem Fall erledigt (auch eine erfolgreiche).
+
+**Fehler im Original:** Die Ereignisnummer wird beim Start einer Fahrt nicht zurückgesetzt `[0x694c]`. Bei einer Route mit nur
+einem Punkt (kein Ereigniswurf) oder beim Abschleppen vor dem ersten Wurf wertet die Abrechnung die Nummer der letzten Fahrt aus;
+endete diese mit Ereignis 20, 21, 24 oder 25, wiederholt sich dessen Folge. Das Remake setzt die Nummer je Fahrt zurück (DEV-004).
 
 **Laufende Kosten** `[0xa382]`:
 
 1. Tank auffüllen: Kapital −= INT(Tank des Typs × Dieselpreis).
-2. Gesamtstrecke += Rückfahrt-km. Tacho += Gesamtstrecke, Reifen-km += Gesamtstrecke, Verschleiß += INT(Gesamtstrecke / km/h).
+2. Gesamtstrecke += Rückfahrt-km (auch nach Abbruch durch Ereignis oder Abschleppen) `[0xa3da]`. Tacho += Gesamtstrecke, Reifen-km += Gesamtstrecke, Verschleiß += INT(Gesamtstrecke / km/h).
 3. Dieselvorrat −= noch nicht ausgeglichener Verbrauch (nicht unter 0).
 4. „KLICK MAUS“, Fahrtzähler +1, weiter mit dem Zugablauf ([ablauf.md](ablauf.md)).

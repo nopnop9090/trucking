@@ -25,3 +25,4 @@ Schreibweise: `RANDOM(n)` = ganze Zufallszahl 0 … n−1 (GFA-Basic). `INT` run
 | [rennen.md](rennen.md) | Jackpot und LKW-Rennen |
 | [punkte.md](punkte.md) | Punkte, Titel, Bestenliste („Yuppi Hall“) |
 | [karte.md](karte.md) | Städte, Länder, Nachbarschaften, Zollstationen (Daten in `data/*.json`) |
+| [heute.md](heute.md) | Regelsatz „Heute“: Euro, heutige Karte, Zoll nur an echten Grenzen, Maut (DEV-001) |

@@ -1,0 +1,20 @@
+{
+  "name": "trucking",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-Remake von TRUCKING – Trans-Europa, The Trucking Game (Atari ST, Martin Bormann, 1988)",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "typecheck": "tsc --noEmit",
+    "data": "python3 -I tools/extract/make_data_json.py ."
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^7.0.2",
+    "vite": "^8.4.2",
+    "vitest": "^5.1.2"
+  }
+}

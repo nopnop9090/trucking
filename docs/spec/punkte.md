@@ -28,7 +28,8 @@ Punkte = LKW-Punkte × 1 500 + (Kapital > 0 ? INT(Kapital / 10) : 0) + Anzahl St
 
 - Datei `TRUCKING.SET/TRUCKER.HC`: 20 Einträge zu je Platz, Name, Firma, Punkte (eine Zeile je Wert). Fehlt die Datei:
   „Wo ist die Highscore-Datei geblieben?“.
-- Grundbestand: ATARI / TRUCKING mit 50 000 … 36 400 Punkten. `TRU_HIGH.PRG` („High-Score Killer“) setzt die Liste
+- Grundbestand: 20 × ATARI / TRUCKING mit 50 000, 49 900, 49 700, 49 400 … 31 000 Punkten (Abstände 100, 200, 300 …; die
+  Datei auf der Diskette enthält davon noch 17). `TRU_HIGH.PRG` („High-Score Killer“) setzt die Liste
   zurück („auf max 50000, min 30000 P.“).
 - Eintragen: einmalig nach der 10. Runde, je Spieler an der ersten Stelle, deren Punkte kleiner sind; die folgenden
   Einträge rücken nach, der letzte fällt heraus. Danach wird die Liste angezeigt und gespeichert.
