@@ -1,0 +1,175 @@
+20.04.1988
+TRUCKER PD-INFO
+-------------------------
+                         TRUCKING
+Ein Spiel von Martin Bormann
+              [entfernt: Anschrift/Bankverbindung des Autors]
+----------------------------------------------------------------------
+TRUCKING ist ein Wirtschaftsspiel fr den ATARI 520 ST mit monochrom -
+Monitor  und  fr  nervenstarke Unternehmer, die sich als Spediteur im
+deutschsprachigen  Raum  und den angrenzenden Nachbarstaaten behaupten
+wollen.
+* LADEN und STARTEN *
+TRUCKING  wird  direkt  geladen,  indem  Sie  TRUCKING.PRG  anklicken.
+Nach  dem  Einlesen  verschiedener  Bilder erscheint das Titelbild mit
+der  Frage,  ob ein bereits abgespeichertes Spiel geladen werden soll.
+Bei  einem  Neustart  wird  die Spieleranzahl, deren Namen und Firmen-
+namen abgefragt.
+* HAUPTMENUE *
+Im  Bild  des  Hauptmenues finden Sie s„mtliche Informationen, die fr
+Sie als Spediteur von Wichtigkeit sein k”nnen, als da sind :
+Name  und  Firmenname,Kapital,Kredith”he  (denn  Sie k”nnen und mssen
+zwangsl„ufig  Schulden  machen),Anzahl der gespielten Runden,die Namen
+der  gew„hlten  Standorte, die Anzahl der sich in Ihrem Besitz befind-
+lichen LKWs u.v.a.
+In Einzelnen:
+Der   Bildschirm  des  Hauptmenues  ist in sechs unterschiedlich groe
+K„sten unterteilt.
+Der  obere  l„ngliche  Kasten  enth„lt die Information der Kredith”he 
+d.h.  bis  zu  max.  diesem  Betrag  k”nnen  Sie Ihr Konto berziehen.
+Weiterhin  enth„lt  er  die  H”he  der Abgaben, die pro Runde gezahlt 
+werden  mssen  (Abgaben sind Abh„ngig von der Lage und der Anzahl der
+von Ihnen gew„hlten Standorte).
+Sie  lesen  den  aktuellen Spieler- und Firmennamen, die aktuelle Run-
+denziffer,den  LKW-Besitzstand  des Spielers, die Anzahl der gew„hlten
+Standorte,die Nummer des angew„hlten Auftragsblattes, sowie die Anzahl
+der  von Ihren LKWs durchgefhrten Fahrten in der aktuellen Runde (pro
+LKW k”nnen Sie eine Auftragsfahrt erledigen).
+Klicken  Sie den eben beschriebenen Kasten an, erhalten Sie eine Grob-
+information ber s„mtliche Spieler.
+Rechts  daneben  befindet sich ein kleiner Kasten, der bei Spielbeginn
+nur  gestrichelte  Linien  enth„lt. Sp„ter werden hier die Namen Ihrer
+(max.  4)  Standorte  stehen  und der aktuell angew„hlte Standort wird
+reverse Dargestellt sein.
+Das  Anw„hlen  eines  anderen Standortes geschieht durch anklicken des
+neuen Standortnamens.
+Das  Feld  *  WEITER * wird angeklickt, wenn Sie als aktueller Spieler
+keine  M”glichkeit  einer  Auftragsannahme  sehen. Der n„chste Spieler
+ist dann an der Reihe.
+Allerdings wird Ihr Konto mit DM 5000 belastet.
+* SPIEL load save * wird angeklickt, wenn Sie den aktuellen Spielstand
+abspeichern  wollen,  oder  einen  alten  Spielstand  einladen wollen.
+*  QUIT  * beendet das aktuelle Spiel, ein neues kann begonnen werden,
+oder  bei  irrtmlichen  Anklicken  des  Feldes das alte Spiel weiter-
+gespielt werden.
+*  Show  YUPPI  HALL * gibt Ihnen einen Einblick in die aktuelle High-
+Scoreliste.
+* SPIELBEGINN *
+Sie beginnen ein neues Spiel mit dem Anw„hlen des Feldes * STANDORTE *
+Auf  der  Karte,  die  nun  erscheint,  sind die anw„hlbaren Standorte
+eingezeichnet. Mit dem Mousecursor fahren Sie auf den dicken Pfeil auf
+der  linken  Seite  des Bildschirms und klicken ihn an. Nun fhren Sie
+den  besagten  Pfeil  auf  den Standort Ihrer Wahl. Erneutes anklicken
+fixiert  den Pfeil auf Ihren Standort, dessen Abgabeh”he pro Runde Sie
+in der linken unteren Bildschirmecke erlesen k”nnen.
+Sie  k”nnen  bis  max. 4 Standorte w„hlen. Nach beendigung der Auswahl
+klicken  Sie  das  Feld ZURšCK an, es fhrt Sie zurck ins Hauptmenue.
+Der  zweite  Schritt  als  frischgebackener Spediteur fhrt Sie in den
+LKW-Laden,  den  Sie mit anklicken des Feldes * LKW kauf verkauf * be-
+treten.
+Sie  haben  die  Auswahl zwischen vier unterschiedlich groen und auch
+teuren  LKWs,  deren fr das Spiel wichtigsten Daten Sie den einzelnen
+Bildern entnehmen k”nnen.
+Zum  Kaufen  wird  zuerst das Feld * KAUFEN * angeklickt, anschlieend
+das  Bild  des  gewnschten  LKWs. Das bichen Kapital, da Ihnen nun 
+noch zur Verfgung steht, sehen Sie in der rechten unteren Bildschirm-
+ecke.
+Zum  Verkaufen  eines LKWs wird das Feld * VERKAUFEN * angeklickt, an-
+schlieend  das Bild des LKWs. Sie erhalten ein Angebot vom Gebraucht-
+LKW-K„ufer  und  k”nnen  sich  mit dem Angebot zufriedengeben, oder es
+ein anderes Mal erneut versuchen.
+Das Feld ZURšCK fhrt Sie zurck ins Hauptmenue.
+Schritt Nummer drei ins Abenteuer eines Truckers ist die Einsichtnahme
+der Auftragsbl„tter.
+Dazu klicken Sie das Feld * AUFTRGE * an.
+Der  wohl  gr”te  Kasten  des Bildschirms enthielt bislang die Infor-
+mation Ihres Punktestandes und des Titels. Jetzt enth„lt er 4 hoffent-
+lich  lohnende  Auftr„ge fr Sie. Maximal k”nnen Sie das Feld AUFTRGE
+4  x  beanspruchen. Haben Sie dann keinen Auftrag fr sich in Anspruch
+genommen,  mssen  Sie  das  Feld  WEITER  anklicken, und der n„chste 
+Spieler ist unweigerlich an der Reihe.
+Im  Auftragsfeld  lesen Sie, welcher LKW fr diesen Auftrag gewnscht 
+wird,  aus  welcher Stadt die betreffende Ware abgeholt werden mu und
+zu  welcher  Stadt  die Ware gelangen soll. Auerdem erfahren Sie den 
+Wert  der  Ladung  und das Transportangebot. Dieses wird auf Ihr Konto
+(hoffentlich)  berwiesen,  wenn  die  Ware  am  Ziel  angelangt  ist.
+Zur  Auftragsannahme  klicken Sie einfach das betreffende Auftragsfeld
+an, welches sich sofort reverse darstellt.
+Denken Sie aber immer daran, da Sie pro Runde jeden LKW nur 1x
+benutzen k”nnen.
+Bei  mehreren  Standorten  k”nnen Sie selbstverst„ndlich jederzeit den
+gnstigsten  Standort  ausw„hlen,  da  von  dort  die  Reise  beginnt.
+STOP-STOP
+Bevor  Sie  bereilt  die  Fahrtroute  anw„hlen,  sollten Sie tanken !
+Unterhalb  des  Feldes, welches Ihr Kapital anzeigt, befindet sich ein
+weiteres Informationsfeld.
+Sie  lesen  die Namen der vier LKWs, dahinter befindet sich eine '1', 
+wenn ein LKW Ihnen geh”rt, dahinter die Menge des eingekauften Diesels
+anschlieend der Tachostand.
+Ein '*' hinter der '1' zeigt an, da dieser LKW schon gefahren wurde.
+Den  Dieselpreis  entnehmen Sie bitte dem Feld, welches sich unterhalb
+des QUIT-Feldes befindet.
+Sie  kaufen Diesel, indem Sie das Dieselmengen-Feld fr den betreffen-
+den LKW anklicken.
+Pro  Klick wird eine komplette Tankfllung eingekauft, der Dieselpreis
+ver„ndert sich.
+Klicken  Sie  den Namen Ihres LKW-Eigentums an, erscheint im Auftrags-
+feld eine Information zu Ihrem LKW. Doch dazu sp„ter.
+Das Feld * FAHRTROUTE * fhrt Sie zu einer weiteren Karte.
+Hier  sind  s„mtliche  fr das Spiel wichtige St„dte eingezeichnet (so
+um die 70 werden es wohl sein - genau 76).
+Sie  wissen  Ihren Standort nicht mehr, auch nicht die Stadt, aus der 
+Sie die Ware abholen sollen und auch nicht die Zielstadt ?
+Macht nichts.
+In  der  linken  unteren Ecke lesen Sie den Staat Ihres Standortes. In
+der  linken  oberen  Ecke lesen Sie die Start- und Zielstadt, darunter
+werden  Sie im Verlauf der Routenfestlegung die zu fahrenden Kilometer
+lesen.
+Sollte  zuf„lligerweise  die Startstadt auch Ihr Standort sein, so ist
+dieser zuerst anzuklicken.
+Von  Ihrem  Standort aus, suchen Sie die gnstigste Strecke zur Start-
+stadt.  Liegt diese in einem anderen Staat, so bersehen Sie die Zoll-
+stationen  nicht (kleine Kreise mit Querbalken). Jeder Punkt oder jede
+Stadt,  die angefahren werden soll, mu angeklickt werden. (Die Anzahl
+erlesen Sie ebenfalls links oben auf dem Bildschirm).
+Damit  das  ganze  nicht  zu  einfach wird, k”nnen Sie sich maximal 11
+Anfahrpunkte  aussuchen,  um  vom  Standort  zur  Sartstadt  zu fahren
+(Ware  abholen),  und  anschlieend  zur  Zielstadt  (Ware abliefern).
+Wie bereits gesagt, vergessen Sie die Zollstationen nicht.
+Das  Feld NEU klicken Sie an, wenn Sie die Route neu bestimmen wollen,
+das Feld GO startet Ihren LKW und die Fahrt geht los.
+Das  Feld  ZURšCK fhrt Sie zurck ins Hauptmenue, um vielleicht doch 
+einen   anderen  Standort  anzuw„hlen,  oder  einen  anderen  Auftrag.
+Bei  mehreren  Spielern  besteht  die  M”glichkeit der bewuten Fahrt-
+sabotage,  bei einem Spieler spielt Ihr ATARI den vermeindlichen Sabo-
+teur.
+Die  Fahrt wird Schritt fr Schritt dokumentiert, bis Sie letztendlich
+(hoffentlich unbeschadet) Ihr Ziel erreichen.
+Durch  Mausklick  geraten  Sie  wieder ins Hauptmenue und der n„chste 
+Spieler  ist  an  der Reihe (besitzen Sie mehrere LKWs, sind Sie noch-
+einmal dran - fr jeden LKW einmal).
+Und  nun zur versprochenen LKW-Information, die Sie erhalten, wenn Sie
+im Hauptmenue den Namen eines Ihrer LKWs anklicken.
+Es  erscheinen  im  Auftragsfeld  einige  technische Daten Ihres LKWs,
+darunter   eine  TšV-Beurteilung  und  eine  Beurteilung  des  Reifen-
+zustands.
+Die  TšV-Beurteilung  reicht  von SEHR GUT bis TšV-SCHOCK, die Reifen-
+beurteilung von SEHR GUT bis SCHRECKLICH.
+Sp„testens  bei  MANGELHAFTem  TšV  sollten  Sie einen CHECK-UP durch-
+fhren  lassen, sp„testens bei GLATT WIE EIN AAL neue Reifen aufziehen
+lassen. Klicken Sie dazu die entsprechenden Felder an.
+Erscheint  ein  Verkaufshinweis  fr den betreffenden LKW, sollten Sie
+alsbald  den  LKW  verkaufen,  da sonst eine Zwangsstillegung durchge-
+fhrt wird.
+* Das LKW-Rennen *
+Strafen, Zollgebhren und vieles andere fliet in einen JACKPOT.
+Ist der JACKPOT gefllt (auch dieses zeigt Ihnen der ATARI an), findet
+ein LKW-Rennen statt, an dem alle Mitspieler - natrlich auch der
+ATARI - teilnehmen. Der Gewinner erh„lt die Summe des JACKPOT'S
+auf seinem Konto Gutgeschrieben.
+Doch  nun  genug  der  grauen Theorie. Das Spiel ist einfacher als be-
+schrieben, der Weg zum SUPER TRUCKER liegt vor Ihnen.
+Viel Spa und HAPPY TRUCKING wnscht
+der Autor des Spiels, der sich ber eine Transitgebhr
+HIGHWAYm„ig freut.
+**********************************************************************

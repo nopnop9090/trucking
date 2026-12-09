@@ -1,0 +1,613 @@
+{
+ "quelle": "TRUCKING.PRG, Datensegment (DATA-Zeilen), Index = Zeile in docs/original/extracted/trucking_data.tsv",
+ "daten": [
+  {
+   "nr": 1,
+   "name": "Paris",
+   "x": 39,
+   "y": 240,
+   "standort": true,
+   "abgabe_pro_runde": 300
+  },
+  {
+   "nr": 2,
+   "name": "Metz",
+   "x": 160,
+   "y": 236,
+   "standort": true,
+   "abgabe_pro_runde": 250
+  },
+  {
+   "nr": 3,
+   "name": "Brüssel",
+   "x": 101,
+   "y": 154,
+   "standort": true,
+   "abgabe_pro_runde": 350
+  },
+  {
+   "nr": 4,
+   "name": "Luxemburg",
+   "x": 156,
+   "y": 202,
+   "standort": true,
+   "abgabe_pro_runde": 150
+  },
+  {
+   "nr": 5,
+   "name": "Rotterdam",
+   "x": 117,
+   "y": 120,
+   "standort": true,
+   "abgabe_pro_runde": 350
+  },
+  {
+   "nr": 6,
+   "name": "Bozen",
+   "x": 289,
+   "y": 334,
+   "standort": true,
+   "abgabe_pro_runde": 150
+  },
+  {
+   "nr": 7,
+   "name": "Zagreb",
+   "x": 400,
+   "y": 355,
+   "standort": true,
+   "abgabe_pro_runde": 150
+  },
+  {
+   "nr": 8,
+   "name": "Salzburg",
+   "x": 328,
+   "y": 289,
+   "standort": true,
+   "abgabe_pro_runde": 300
+  },
+  {
+   "nr": 9,
+   "name": "Wien",
+   "x": 387,
+   "y": 278,
+   "standort": true,
+   "abgabe_pro_runde": 350
+  },
+  {
+   "nr": 10,
+   "name": "München",
+   "x": 278,
+   "y": 270,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 11,
+   "name": "Stuttgart",
+   "x": 219,
+   "y": 249,
+   "standort": true,
+   "abgabe_pro_runde": 350
+  },
+  {
+   "nr": 12,
+   "name": "Nürnberg",
+   "x": 273,
+   "y": 220,
+   "standort": true,
+   "abgabe_pro_runde": 350
+  },
+  {
+   "nr": 13,
+   "name": "Frankfurt",
+   "x": 221,
+   "y": 188,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 14,
+   "name": "Köln",
+   "x": 191,
+   "y": 162,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 15,
+   "name": "Hannover",
+   "x": 243,
+   "y": 106,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 16,
+   "name": "Wilhelmsha.",
+   "x": 211,
+   "y": 60,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 17,
+   "name": "Bremen",
+   "x": 236,
+   "y": 75,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 18,
+   "name": "Hamburg",
+   "x": 257,
+   "y": 46,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 19,
+   "name": "Rostock",
+   "x": 310,
+   "y": 39,
+   "standort": true,
+   "abgabe_pro_runde": 250
+  },
+  {
+   "nr": 20,
+   "name": "Berlin/W.",
+   "x": 331,
+   "y": 112,
+   "standort": true,
+   "abgabe_pro_runde": 400
+  },
+  {
+   "nr": 21,
+   "name": "Prag",
+   "x": 361,
+   "y": 220,
+   "standort": true,
+   "abgabe_pro_runde": 200
+  },
+  {
+   "nr": 22,
+   "name": "Brünn",
+   "x": 463,
+   "y": 230,
+   "standort": true,
+   "abgabe_pro_runde": 100
+  },
+  {
+   "nr": 23,
+   "name": "Budapest",
+   "x": 481,
+   "y": 280,
+   "standort": true,
+   "abgabe_pro_runde": 100
+  },
+  {
+   "nr": 24,
+   "name": "Danzig",
+   "x": 504,
+   "y": 14,
+   "standort": true,
+   "abgabe_pro_runde": 100
+  },
+  {
+   "nr": 25,
+   "name": "Posen",
+   "x": 445,
+   "y": 111,
+   "standort": true,
+   "abgabe_pro_runde": 150
+  },
+  {
+   "nr": 26,
+   "name": "Warschau",
+   "x": 591,
+   "y": 100,
+   "standort": true,
+   "abgabe_pro_runde": 150
+  },
+  {
+   "nr": 27,
+   "name": "Calais",
+   "x": 20,
+   "y": 153,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 28,
+   "name": "Reims",
+   "x": 76,
+   "y": 214,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 29,
+   "name": "Nancy",
+   "x": 177,
+   "y": 259,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 30,
+   "name": "Mühlh.",
+   "x": 177,
+   "y": 280,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 31,
+   "name": "Dijon",
+   "x": 134,
+   "y": 298,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 32,
+   "name": "Lyon",
+   "x": 131,
+   "y": 348,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 33,
+   "name": "Clermont-F.",
+   "x": 45,
+   "y": 333,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 34,
+   "name": "Troyes",
+   "x": 86,
+   "y": 261,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 35,
+   "name": "Antwerpen",
+   "x": 116,
+   "y": 144,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 36,
+   "name": "Den Haag",
+   "x": 116,
+   "y": 99,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 37,
+   "name": "Amsterdam",
+   "x": 134,
+   "y": 88,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 38,
+   "name": "Groningen",
+   "x": 184,
+   "y": 58,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 39,
+   "name": "Basel",
+   "x": 184,
+   "y": 299,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 40,
+   "name": "Zürich",
+   "x": 217,
+   "y": 302,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 41,
+   "name": "Genf",
+   "x": 168,
+   "y": 328,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 42,
+   "name": "Turin",
+   "x": 191,
+   "y": 379,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 43,
+   "name": "Padua",
+   "x": 284,
+   "y": 377,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 44,
+   "name": "Mailand",
+   "x": 237,
+   "y": 360,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 45,
+   "name": "Venedig",
+   "x": 308,
+   "y": 373,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 46,
+   "name": "Bergamo",
+   "x": 254,
+   "y": 345,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 47,
+   "name": "Triest",
+   "x": 340,
+   "y": 359,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 48,
+   "name": "Rijeka",
+   "x": 374,
+   "y": 389,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 49,
+   "name": "Belgrad",
+   "x": 537,
+   "y": 376,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 50,
+   "name": "Temesvar",
+   "x": 587,
+   "y": 362,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 51,
+   "name": "Arad",
+   "x": 588,
+   "y": 342,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 52,
+   "name": "Großwarein",
+   "x": 613,
+   "y": 292,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 53,
+   "name": "Szegedin",
+   "x": 558,
+   "y": 327,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 54,
+   "name": "Fünfkirchen",
+   "x": 462,
+   "y": 340,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 55,
+   "name": "Ostrau",
+   "x": 509,
+   "y": 198,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 56,
+   "name": "Krakau",
+   "x": 579,
+   "y": 183,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 57,
+   "name": "Kattowitz",
+   "x": 536,
+   "y": 179,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 58,
+   "name": "Lodz",
+   "x": 547,
+   "y": 122,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 59,
+   "name": "Thorn",
+   "x": 513,
+   "y": 75,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 60,
+   "name": "Königsberg",
+   "x": 546,
+   "y": 3,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 61,
+   "name": "Stettin",
+   "x": 376,
+   "y": 72,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 62,
+   "name": "Magdeburg",
+   "x": 291,
+   "y": 127,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 63,
+   "name": "Leipzig",
+   "x": 316,
+   "y": 158,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 64,
+   "name": "Dresden",
+   "x": 350,
+   "y": 165,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 65,
+   "name": "Erfurth",
+   "x": 283,
+   "y": 166,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 66,
+   "name": "Kiel",
+   "x": 262,
+   "y": 22,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 67,
+   "name": "Lübeck",
+   "x": 270,
+   "y": 39,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 68,
+   "name": "Oldenburg",
+   "x": 207,
+   "y": 84,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 69,
+   "name": "Osnabrück",
+   "x": 203,
+   "y": 107,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 70,
+   "name": "Hildesheim",
+   "x": 249,
+   "y": 123,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 71,
+   "name": "Essen",
+   "x": 199,
+   "y": 140,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 72,
+   "name": "Düsseldorf",
+   "x": 184,
+   "y": 144,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 73,
+   "name": "Koblenz",
+   "x": 186,
+   "y": 183,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 74,
+   "name": "Mainz",
+   "x": 210,
+   "y": 209,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 75,
+   "name": "Würzburg",
+   "x": 246,
+   "y": 211,
+   "standort": false,
+   "abgabe_pro_runde": null
+  },
+  {
+   "nr": 76,
+   "name": "Saarbrücken",
+   "x": 188,
+   "y": 229,
+   "standort": false,
+   "abgabe_pro_runde": null
+  }
+ ]
+}

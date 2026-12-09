@@ -1,0 +1,712 @@
+idx	offset_data	text
+0	0x0000	Paris
+1	0x0006	Metz
+2	0x000b	Brüssel
+3	0x0013	Luxemburg
+4	0x001d	Rotterdam
+5	0x0027	Bozen
+6	0x002d	Zagreb
+7	0x0034	Salzburg
+8	0x003d	Wien
+9	0x0042	München
+10	0x004a	Stuttgart
+11	0x0054	Nürnberg
+12	0x005d	Frankfurt
+13	0x0067	Köln
+14	0x006c	Hannover
+15	0x0075	Wilhelmsha.
+16	0x0081	Bremen
+17	0x0088	Hamburg
+18	0x0090	Rostock
+19	0x0098	Berlin/W.
+20	0x00a2	Prag
+21	0x00a7	Brünn
+22	0x00ad	Budapest
+23	0x00b6	Danzig
+24	0x00bd	Posen
+25	0x00c3	Warschau
+26	0x00cc	Calais
+27	0x00d3	Reims
+28	0x00d9	Nancy
+29	0x00df	Mühlh.
+30	0x00e6	Dijon
+31	0x00ec	Lyon
+32	0x00f1	Clermont-F.
+33	0x00fd	Troyes
+34	0x0104	Antwerpen
+35	0x010e	Den Haag
+36	0x0117	Amsterdam
+37	0x0121	Groningen
+38	0x012b	Basel
+39	0x0131	Zürich
+40	0x0138	Genf
+41	0x013d	Turin
+42	0x0143	Padua
+43	0x0149	Mailand
+44	0x0151	Venedig
+45	0x0159	Bergamo
+46	0x0161	Triest
+47	0x0168	Rijeka
+48	0x016f	Belgrad
+49	0x0177	Temesvar
+50	0x0180	Arad
+51	0x0185	Großwarein
+52	0x0190	Szegedin
+53	0x0199	Fünfkirchen
+54	0x01a5	Ostrau
+55	0x01ac	Krakau
+56	0x01b3	Kattowitz
+57	0x01bd	Lodz
+58	0x01c2	Thorn
+59	0x01c8	Königsberg
+60	0x01d3	Stettin
+61	0x01db	Magdeburg
+62	0x01e5	Leipzig
+63	0x01ed	Dresden
+64	0x01f5	Erfurth
+65	0x01fd	Kiel
+66	0x0202	Lübeck
+67	0x0209	Oldenburg
+68	0x0213	Osnabrück
+69	0x021d	Hildesheim
+70	0x0228	Essen
+71	0x022e	Düsseldorf
+72	0x0239	Koblenz
+73	0x0241	Mainz
+74	0x0247	Würzburg
+75	0x0250	Saarbrücken
+76	0x025c	39
+77	0x025f	240
+78	0x0263	160
+79	0x0267	236
+80	0x026b	101
+81	0x026f	154
+82	0x0273	156
+83	0x0277	202
+84	0x027b	117
+85	0x027f	120
+86	0x0283	289
+87	0x0287	334
+88	0x028b	400
+89	0x028f	355
+90	0x0293	328
+91	0x0297	289
+92	0x029b	387
+93	0x029f	278
+94	0x02a3	278
+95	0x02a7	270
+96	0x02ab	219
+97	0x02af	249
+98	0x02b3	273
+99	0x02b7	220
+100	0x02bb	221
+101	0x02bf	188
+102	0x02c3	191
+103	0x02c7	162
+104	0x02cb	243
+105	0x02cf	106
+106	0x02d3	211
+107	0x02d7	60
+108	0x02da	236
+109	0x02de	75
+110	0x02e1	257
+111	0x02e5	46
+112	0x02e8	310
+113	0x02ec	39
+114	0x02ef	331
+115	0x02f3	112
+116	0x02f7	361
+117	0x02fb	220
+118	0x02ff	463
+119	0x0303	230
+120	0x0307	481
+121	0x030b	280
+122	0x030f	504
+123	0x0313	14
+124	0x0316	445
+125	0x031a	111
+126	0x031e	591
+127	0x0322	100
+128	0x0326	20
+129	0x0329	153
+130	0x032d	76
+131	0x0330	214
+132	0x0334	177
+133	0x0338	259
+134	0x033c	177
+135	0x0340	280
+136	0x0344	134
+137	0x0348	298
+138	0x034c	131
+139	0x0350	348
+140	0x0354	45
+141	0x0357	333
+142	0x035b	86
+143	0x035e	261
+144	0x0362	116
+145	0x0366	144
+146	0x036a	116
+147	0x036e	99
+148	0x0371	134
+149	0x0375	88
+150	0x0378	184
+151	0x037c	58
+152	0x037f	184
+153	0x0383	299
+154	0x0387	217
+155	0x038b	302
+156	0x038f	168
+157	0x0393	328
+158	0x0397	191
+159	0x039b	379
+160	0x039f	284
+161	0x03a3	377
+162	0x03a7	237
+163	0x03ab	360
+164	0x03af	308
+165	0x03b3	373
+166	0x03b7	254
+167	0x03bb	345
+168	0x03bf	340
+169	0x03c3	359
+170	0x03c7	374
+171	0x03cb	389
+172	0x03cf	537
+173	0x03d3	376
+174	0x03d7	587
+175	0x03db	362
+176	0x03df	588
+177	0x03e3	342
+178	0x03e7	613
+179	0x03eb	292
+180	0x03ef	558
+181	0x03f3	327
+182	0x03f7	462
+183	0x03fb	340
+184	0x03ff	509
+185	0x0403	198
+186	0x0407	579
+187	0x040b	183
+188	0x040f	536
+189	0x0413	179
+190	0x0417	547
+191	0x041b	122
+192	0x041f	513
+193	0x0423	75
+194	0x0426	546
+195	0x042a	3
+196	0x042c	376
+197	0x0430	72
+198	0x0433	291
+199	0x0437	127
+200	0x043b	316
+201	0x043f	158
+202	0x0443	350
+203	0x0447	165
+204	0x044b	283
+205	0x044f	166
+206	0x0453	262
+207	0x0457	22
+208	0x045a	270
+209	0x045e	39
+210	0x0461	207
+211	0x0465	84
+212	0x0468	203
+213	0x046c	107
+214	0x0470	249
+215	0x0474	123
+216	0x0478	199
+217	0x047c	140
+218	0x0480	184
+219	0x0484	144
+220	0x0488	186
+221	0x048c	183
+222	0x0490	210
+223	0x0494	209
+224	0x0498	246
+225	0x049c	211
+226	0x04a0	188
+227	0x04a4	229
+228	0x04a8	300
+229	0x04ac	250
+230	0x04b0	350
+231	0x04b4	150
+232	0x04b8	350
+233	0x04bc	150
+234	0x04c0	150
+235	0x04c4	300
+236	0x04c8	350
+237	0x04cc	400
+238	0x04d0	350
+239	0x04d4	350
+240	0x04d8	400
+241	0x04dc	400
+242	0x04e0	400
+243	0x04e4	400
+244	0x04e8	400
+245	0x04ec	400
+246	0x04f0	250
+247	0x04f4	400
+248	0x04f8	200
+249	0x04fc	100
+250	0x0500	100
+251	0x0504	100
+252	0x0508	150
+253	0x050c	150
+254	0x0510	Schweinefleisch
+255	0x0520	3
+256	0x0522	15000
+257	0x0528	Rindfleisch
+258	0x0534	3
+259	0x0536	20000
+260	0x053c	Geflügelfleisch
+261	0x054c	3
+262	0x054e	10000
+263	0x0554	Kohl
+264	0x0559	5
+265	0x055b	1000
+266	0x0560	Erbsen
+267	0x0567	5
+268	0x0569	1000
+269	0x056e	Tomaten
+270	0x0576	5
+271	0x0578	3000
+272	0x057d	Gurken
+273	0x0584	5
+274	0x0586	3000
+275	0x058b	Kartoffeln
+276	0x0596	5
+277	0x0598	1400
+278	0x059d	Äpfel
+279	0x05a3	5
+280	0x05a5	900
+281	0x05a9	Bananen
+282	0x05b1	5
+283	0x05b3	1400
+284	0x05b8	Zitronen
+285	0x05c1	5
+286	0x05c3	1000
+287	0x05c8	Apfelsinen
+288	0x05d3	5
+289	0x05d5	1500
+290	0x05da	Möbel
+291	0x05e0	8
+292	0x05e2	1000
+293	0x05e7	Autos
+294	0x05ed	4
+295	0x05ef	150000
+296	0x05f6	Computer
+297	0x05ff	5
+298	0x0601	8000
+299	0x0606	Pakete
+300	0x060d	1
+301	0x060f	5000
+302	0x0614	Zeitungen
+303	0x061e	1
+304	0x0620	3000
+305	0x0625	Teppichböden
+306	0x0632	2
+307	0x0634	15000
+308	0x063a	Tiefkühlkost
+309	0x0647	3
+310	0x0649	15000
+311	0x064f	Kaffee
+312	0x0656	2
+313	0x0658	12000
+314	0x065e	Uhren
+315	0x0664	1
+316	0x0666	18000
+317	0x066c	Waschmaschinen
+318	0x067b	7
+319	0x067d	1000
+320	0x0682	Fernseher
+321	0x068c	8
+322	0x068e	1500
+323	0x0693	Holz
+324	0x0698	4
+325	0x069a	45000
+326	0x06a0	Kohle
+327	0x06a6	4
+328	0x06a8	30000
+329	0x06ae	Zucker
+330	0x06b5	4
+331	0x06b7	33000
+332	0x06bd	Oel
+333	0x06c1	4
+334	0x06c3	55000
+335	0x06c9	Benzin
+336	0x06d0	4
+337	0x06d2	65000
+338	0x06d8	Rohre
+339	0x06de	4
+340	0x06e0	18000
+341	0x06e6	Kies
+342	0x06eb	4
+343	0x06ed	16000
+344	0x06f3	Steine
+345	0x06fa	4
+346	0x06fc	15000
+347	0x0702	Zementsäcke
+348	0x070e	4
+349	0x0710	50000
+350	0x0716	Farben
+351	0x071d	5
+352	0x071f	3500
+353	0x0724	Autoreifen
+354	0x072f	6
+355	0x0731	1500
+356	0x0736	Torf
+357	0x073b	2
+358	0x073d	5000
+359	0x0742	Blumenerde
+360	0x074d	5
+361	0x074f	2000
+362	0x0754	Spielzeug
+363	0x075e	8
+364	0x0760	1000
+365	0x0765	Gemälde
+366	0x076d	3
+367	0x076f	250000
+368	0x0776	Werkzeug
+369	0x077f	8
+370	0x0781	1300
+371	0x0786	Videorecorder
+372	0x0794	5
+373	0x0796	5000
+374	0x079b	Geschirrspüler
+375	0x07aa	7
+376	0x07ac	2400
+377	0x07b1	HIFI-Anlagen
+378	0x07be	5
+379	0x07c0	5000
+380	0x07c5	Midi-Truck
+381	0x07d0	36500
+382	0x07d6	Street-Master
+383	0x07e4	85000
+384	0x07ea	Big Mac
+385	0x07f2	196734
+386	0x07f9	Uni-Trans
+387	0x0803	235500
+388	0x080a	titel.pic
+389	0x0814	karte_zl.pic
+390	0x0821	standort.pic
+391	0x082e	lkw_kauf.pic
+392	0x083b	desk.pic
+393	0x0844	103
+394	0x0848	186
+395	0x084c	140
+396	0x0850	143
+397	0x0854	146
+398	0x0858	194
+399	0x085c	186
+400	0x0860	99
+401	0x0863	171
+402	0x0867	128
+403	0x086b	166
+404	0x086f	169
+405	0x0873	170
+406	0x0877	201
+407	0x087b	194
+408	0x087f	268
+409	0x0883	163
+410	0x0887	310
+411	0x088b	156
+412	0x088f	373
+413	0x0893	223
+414	0x0897	352
+415	0x089b	213
+416	0x089f	287
+417	0x08a3	252
+418	0x08a7	311
+419	0x08ab	276
+420	0x08af	324
+421	0x08b3	343
+422	0x08b7	349
+423	0x08bb	367
+424	0x08bf	332
+425	0x08c3	431
+426	0x08c7	339
+427	0x08cb	568
+428	0x08cf	359
+429	0x08d3	588
+430	0x08d7	321
+431	0x08db	404
+432	0x08df	299
+433	0x08e3	284
+434	0x08e7	297
+435	0x08eb	325
+436	0x08ef	271
+437	0x08f3	387
+438	0x08f7	252
+439	0x08fb	480
+440	0x08ff	264
+441	0x0903	320
+442	0x0907	230
+443	0x090b	334
+444	0x090f	188
+445	0x0913	416
+446	0x0917	170
+447	0x091b	538
+448	0x091f	203
+449	0x0923	376
+450	0x0927	118
+451	0x092b	262
+452	0x092f	181
+453	0x0933	280
+454	0x0937	63
+455	0x093a	Frankreich
+456	0x0945	15
+457	0x0948	149
+458	0x094c	180
+459	0x0950	354
+460	0x0954	Luxemburg
+461	0x095e	153
+462	0x0962	196
+463	0x0966	162
+464	0x096a	212
+465	0x096e	Belgien
+466	0x0976	55
+467	0x0979	142
+468	0x097d	123
+469	0x0981	159
+470	0x0985	Holland
+471	0x098d	108
+472	0x0991	50
+473	0x0994	190
+474	0x0998	124
+475	0x099c	BRD
+476	0x09a0	181
+477	0x09a4	17
+478	0x09a7	282
+479	0x09ab	278
+480	0x09af	DDR
+481	0x09b3	271
+482	0x09b7	29
+483	0x09ba	386
+484	0x09be	173
+485	0x09c2	Schweiz
+486	0x09ca	162
+487	0x09ce	291
+488	0x09d2	225
+489	0x09d6	338
+490	0x09da	Österreich
+491	0x09e5	316
+492	0x09e9	272
+493	0x09ed	398
+494	0x09f1	301
+495	0x09f5	Italien
+496	0x09fd	155
+497	0x0a01	331
+498	0x0a05	350
+499	0x0a09	391
+500	0x0a0d	Jugoslawien
+501	0x0a19	363
+502	0x0a1d	345
+503	0x0a21	559
+504	0x0a25	392
+505	0x0a29	Rumänien
+506	0x0a32	580
+507	0x0a36	283
+508	0x0a3a	634
+509	0x0a3e	377
+510	0x0a42	Ungarn
+511	0x0a49	438
+512	0x0a4d	273
+513	0x0a51	574
+514	0x0a55	346
+515	0x0a59	Tschechoslowakei
+516	0x0a6a	337
+517	0x0a6e	191
+518	0x0a72	522
+519	0x0a76	245
+520	0x0a7a	Polen
+521	0x0a80	404
+522	0x0a84	0
+523	0x0a86	606
+524	0x0a8a	195
+525	0x0a8e	65
+526	0x0a91	12
+527	0x0a94	230
+528	0x0a98	120
+529	0x0a9c	541
+530	0x0aa0	150
+531	0x0aa4	22
+532	0x0aa7	810
+533	0x0aab	120
+534	0x0aaf	681
+535	0x0ab3	250
+536	0x0ab7	65
+537	0x0aba	3850
+538	0x0abf	130
+539	0x0ac3	384
+540	0x0ac7	250
+541	0x0acb	78
+542	0x0ace	4400
+543	0x0ad3	110
+544	0x0ad7	320
+545	0x0adb	9
+546	0x0add	7
+547	0x0adf	5
+548	0x0ae1	3
+549	0x0ae3	-1
+550	0x0ae6	5
+551	0x0ae8	3
+552	0x0aea	-1
+553	0x0aed	1
+554	0x0aef	2
+555	0x0af1	4
+556	0x0af3	5
+557	0x0af5	-1
+558	0x0af8	3
+559	0x0afa	5
+560	0x0afc	-1
+561	0x0aff	1
+562	0x0b01	2
+563	0x0b03	3
+564	0x0b05	4
+565	0x0b07	6
+566	0x0b09	7
+567	0x0b0b	8
+568	0x0b0d	13
+569	0x0b10	-1
+570	0x0b13	5
+571	0x0b15	13
+572	0x0b18	14
+573	0x0b1b	-1
+574	0x0b1e	1
+575	0x0b20	5
+576	0x0b22	8
+577	0x0b24	9
+578	0x0b26	-1
+579	0x0b29	5
+580	0x0b2b	7
+581	0x0b2d	9
+582	0x0b2f	10
+583	0x0b32	12
+584	0x0b35	13
+585	0x0b38	-1
+586	0x0b3b	1
+587	0x0b3d	7
+588	0x0b3f	8
+589	0x0b41	10
+590	0x0b44	-1
+591	0x0b47	9
+592	0x0b49	8
+593	0x0b4b	11
+594	0x0b4e	12
+595	0x0b51	-1
+596	0x0b54	10
+597	0x0b57	12
+598	0x0b5a	-1
+599	0x0b5d	8
+600	0x0b5f	10
+601	0x0b62	11
+602	0x0b65	13
+603	0x0b68	-1
+604	0x0b6b	5
+605	0x0b6d	6
+606	0x0b6f	8
+607	0x0b71	12
+608	0x0b74	14
+609	0x0b77	-1
+610	0x0b7a	6
+611	0x0b7c	13
+612	0x0b7f	-1
+613	0x0b82	sehr gut
+614	0x0b8b	gut
+615	0x0b8f	befriedigend
+616	0x0b9c	ausreichend
+617	0x0ba8	mangelhaft
+618	0x0bb3	riskant
+619	0x0bbb	baldige Stillegung erforderlich
+620	0x0bdb	TÜV - Schock
+621	0x0be8	sehr gut
+622	0x0bf1	gut
+623	0x0bf5	befriedigend
+624	0x0c02	ausreichend
+625	0x0c0e	angenagtes Profil
+626	0x0c20	kaum Profil
+627	0x0c2c	glatt wie ein Aal
+628	0x0c3e	schrecklich
+629	0x0c4a	Fußgänger
+630	0x0c54	Driver
+631	0x0c5b	Big Trucker
+632	0x0c67	Street Champ
+633	0x0c74	Highway Master
+634	0x0c83	Super Trucker
+635	0x0c91	Ihr Fahrer fuhr volltrunken gegen  
+636	0x0cb5	einen Baum. Dabei ging die Ladung  
+637	0x0cd9	über Bord. Der LKW mußte           
+638	0x0cfd	repariert werden. Sie haften für   
+639	0x0d21	die Ladung.                        
+640	0x0d45	Ihr Fahrer verliebte sich in eine  
+641	0x0d69	hübsche Anhalterin und fuhr mit    
+642	0x0d8d	ihr in sein Glück.                 
+643	0x0db1	IHR Pech : der LKW ist futsch und  
+644	0x0dd5	Sie haften für die Ladung          
+645	0x0df9	Ihr Fahrer hat 100.000 DM auf der  
+646	0x0e1d	Straße gefunden.                   
+647	0x0e41	Daraufhin verschwand er und ließ   
+648	0x0e65	den LKW samt Ladung stehen.        
+649	0x0e89	Kosten für Ersatzfahrer:1000 DM    
+650	0x0ead	Unverschuldet wurde Ihr LKW in     
+651	0x0ed1	einen Unfall verwickelt. Der       
+652	0x0ef5	Schaden war beträchtlich. Die      
+653	0x0f19	Versicherung zahlt Ihnen einen     
+654	0x0f3d	neuen LKW und die Frachtrate.      
+655	0x0f61	An einem TRUCK STOP wurde Ihr      
+656	0x0f85	Fahrer in ein längeres Gespräch    
+657	0x0fa9	über die Schweinezucht verwickelt. 
+658	0x0fcd	Die Ladung wurde gestohlen, für    
+659	0x0ff1	die SIE jetzt haften müssen.       
+660	0x1015	In einem Akt übergroßer Nächsten-  
+661	0x1039	liebe verkaufte Ihr Fahrer die     
+662	0x105d	LKW-Ladung für den halben Preis.   
+663	0x1081	Sie haften aber für den ganzen     
+664	0x10a5	Wert der Ladung. GLÜCKWUNSCH !     
+665	0x10c9	Ihr Fahrer spielte Monopoli mit    
+666	0x10ed	gefälschtem Spielgeld. Dafür       
+667	0x1111	geht er 14 Tage ins Gefängnis.     
+668	0x1135	Ihr LKW altert derweil auf dem     
+669	0x1159	Gefängnishof vor sich hin.         
+670	0x117d	Sehr holprige Strecke. Nicht nur,  
+671	0x11a1	daß Ihrem Fahrer immer schlecht    
+672	0x11c5	wird, nein auch den Reifen         
+673	0x11e9	Ihres LKWs bekommt dieser Weg      
+674	0x120d	überhaupt nicht.                   
+675	0x1231	Irgent ein Schmierfink malte ein   
+676	0x1255	übergroßes PIN-UP-GIRL auf Ihren   
+677	0x1279	LKW. Dieser muß nun neu Lackiert   
+678	0x129d	werden und drei lange Tage vor     
+679	0x12c1	sich hin trocknen.                 
+680	0x12e5	GRATULATION !                      
+681	0x1309	Ihr Fahrer war der schnellste auf  
+682	0x132d	der Autobahn. Die Radaranlage wurde
+683	0x1351	durch den Fahrtsog völlig zerstört.
+684	0x1375	SIE überweisen die Strafe !        
+685	0x1399	      ****  SABOTAGE ****          
+686	0x13bd	Ein wirklich fürchterlicher Mensch 
+687	0x13e1	manipulierte die EDV-Anlage Ihrer  
+688	0x1405	Bank, sodaß die 1/2 Frachtrate das 
+689	0x1429	Konto des Saboteurs erreicht. SORRY
+690	0x144d	+++++++++++++++++++++++++++++++++++
+691	0x1471	+ An den Saboteur +STOP+          +
+692	0x1495	+ SABOTAGE nicht geglückt +STOP+  +
+693	0x14b9	+ ZAHLEN MÜSSEN SIE TROTZDEM +STOP+
+694	0x14dd	+++++++++++++++++++++++++++++++++++
+695	0x1501	+++++++++++++++++++++++++++++++++++
+696	0x1525	+ Sabotage wurde nicht durchge-   +
+697	0x1549	+ führt +STOP+ Geld wird nicht    +
+698	0x156d	+ erstattet +STOP+ Danke schön !  +
+699	0x1591	+++++++++++++++++++++++++++++++++++
+700	0x15b5	Ihr Fahrer fand in einem Abfallkorb
+701	0x15d9	Bargeld in Höhe von 50.000 DM.     
+702	0x15fd	Dieses Geld teilt er mit Ihnen,    
+703	0x1621	weil Sie ihm schon seit Jahren eine
+704	0x1645	Gehaltserhöhung versprochen haben. 
+705	0x1669	An den Spediteur +STOP+ sagen Sie  
+706	0x168d	Ihrem Fahrer +STOP+ daß er auf der 
+707	0x16b1	Autobahn +STOP+ nicht im Walzertakt
+708	0x16d5	LKW fahren darf +STOP+ ........... 
+709	0x16f9	Ordnungsstrafe : 436 DM +STOP+     
+710	0x171d	C
